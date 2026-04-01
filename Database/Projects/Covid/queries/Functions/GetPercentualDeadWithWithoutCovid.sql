@@ -1,0 +1,22 @@
+﻿CREATE FUNCTION [dbo].[PercentualiMortiConESenzaCovid]
+(
+	@data NVARCHAR(10)
+)
+RETURNS @returntable TABLE
+(
+	_denominazione_regione NVARCHAR(50) NULL,
+	MORTI_TOTALI INT NULL,
+	MORTI_CON_COVID INT NULL,
+	MORTI_SENZA_COVID INT NULL,
+	PERCENTUALE_MORTI_CON_COVID FLOAT NULL,
+	PERCENTUALE_MORTI_SENZA_COVID FLOAT NULL	
+)
+AS
+BEGIN
+	INSERT @returntable
+	SELECT _denominazione_regione, MORTI_TOTALI, _deceduti, MORTI_TOTALI-_deceduti, CAST(_deceduti AS FLOAT)/CAST(MORTI_TOTALI AS FLOAT), CAST(MORTI_TOTALI-_deceduti AS FLOAT)/CAST(MORTI_TOTALI AS FLOAT)
+	FROM BollettinoFromData(@data), MortiPerRegioneInData(@data)
+	WHERE NOME_REGIONE = _denominazione_regione
+
+	RETURN
+END

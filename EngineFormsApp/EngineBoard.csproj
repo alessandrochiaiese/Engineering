@@ -1,0 +1,557 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B15A5760-9FF3-4C23-8A2C-5F98C663A9A1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>EngineFormsApp</RootNamespace>
+    <AssemblyName>EngineFormsApp</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="HtmlAgilityPack, Version=1.11.28.0, Culture=neutral, PublicKeyToken=bd319b19eaf3b43a, processorArchitecture=MSIL">
+      <HintPath>..\packages\HtmlAgilityPack.1.11.28\lib\Net45\HtmlAgilityPack.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTK, Version=1.1.0.0, Culture=neutral, PublicKeyToken=bad199fe84eb3df4, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenTK.1.1.2225.0\lib\net20\OpenTK.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTK.GLControl, Version=1.1.0.0, Culture=neutral, PublicKeyToken=bad199fe84eb3df4, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenTK.GLControl.1.1.2225.0\lib\net20\OpenTK.GLControl.dll</HintPath>
+    </Reference>
+    <Reference Include="Selenium.WebDriverBackedSelenium, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Selenium.WebDriverBackedSelenium.4.0.0-alpha07\lib\net46\Selenium.WebDriverBackedSelenium.ref.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing.Common, Version=4.0.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Drawing.Common.4.7.0\lib\net461\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Primitives, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Drawing.Primitives.4.3.0\lib\net45\System.Drawing.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.RuntimeInformation, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.InteropServices.RuntimeInformation.4.3.0\lib\net45\System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Windows.Forms.DataVisualization.Design" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Tesseract, Version=4.1.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Tesseract.4.1.1\lib\net45\Tesseract.dll</HintPath>
+    </Reference>
+    <Reference Include="WebDriver, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Selenium.WebDriver.4.0.0-alpha07\lib\net46\WebDriver.dll</HintPath>
+    </Reference>
+    <Reference Include="WebDriver.Support, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Selenium.Support.4.0.0-alpha07\lib\net46\WebDriver.Support.dll</HintPath>
+    </Reference>
+    <Reference Include="ZedGraph, Version=6.0.0.0, Culture=neutral, PublicKeyToken=02a83cbd123fcd60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZedGraph.6.0.0-alpha0001\lib\net46\ZedGraph.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddingTreeNode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddingTreeNode.Designer.cs">
+      <DependentUpon>AddingTreeNode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\Bayes\BayesClassifier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\Bayes\BayesClassifier.Designer.cs">
+      <DependentUpon>BayesClassifier.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\Bayes\Category.cs" />
+    <Compile Include="AI\Classification\Bayes\Classifier.cs" />
+    <Compile Include="AI\Classification\Bayes\ExcludedPhrases.cs" />
+    <Compile Include="AI\Classification\Bayes\IClassifier.cs" />
+    <Compile Include="AI\Classification\Bayes\PhraseCount.cs" />
+    <Compile Include="AI\Classification\KMeans\ArticleClassifier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\ArticleClassifier.Designer.cs">
+      <DependentUpon>ArticleClassifier.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\Centroid.cs" />
+    <Compile Include="AI\Classification\KMeans\ColumnItem.cs" />
+    <Compile Include="AI\Classification\KMeans\DiscoverClusters.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\DiscoverClusters.designer.cs">
+      <DependentUpon>DiscoverClusters.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\DPoint.cs" />
+    <Compile Include="AI\Classification\KMeans\EuclideanDistance.cs" />
+    <Compile Include="AI\Classification\KMeans\frmImageSegmentation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\frmImageSegmentation.designer.cs">
+      <DependentUpon>frmImageSegmentation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\frmPresenter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\frmPresenter.designer.cs">
+      <DependentUpon>frmPresenter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\frmText.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\frmText.designer.cs">
+      <DependentUpon>frmText.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\frmVisualization.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\frmVisualization.designer.cs">
+      <DependentUpon>frmVisualization.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\frmWords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\frmWords.designer.cs">
+      <DependentUpon>frmWords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\IDistance.cs" />
+    <Compile Include="AI\Classification\KMeans\ImageClassifier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\ImageClassifier.designer.cs">
+      <DependentUpon>ImageClassifier.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\ImageReverse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\ImageReverse.Designer.cs">
+      <DependentUpon>ImageReverse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\ImageSearchAlgorithm.cs" />
+    <Compile Include="AI\Classification\KMeans\ImageSegmentation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\ImageSegmentation.Designer.cs">
+      <DependentUpon>ImageSegmentation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\KMeans.cs" />
+    <Compile Include="AI\Classification\KMeans\KMeansEventArgs.cs" />
+    <Compile Include="AI\Classification\KMeans\Misc.cs" />
+    <Compile Include="AI\Classification\KMeans\SearchImage.cs" />
+    <Compile Include="AI\Classification\KMeans\TrainItem.cs" />
+    <Compile Include="AI\Classification\KMeans\UserControl1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\UserControl1.Designer.cs">
+      <DependentUpon>UserControl1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\UserState.cs" />
+    <Compile Include="AI\Classification\KMeans\VisualColumn.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AI\Classification\KMeans\VisualColumn.designer.cs">
+      <DependentUpon>VisualColumn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\LSTM\Seq2Seq\AttentionDecoder.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\AttentionSeq2Seq.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\AttentionUnit.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\ContextDecoder.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\ContextSeq2Seq.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\CostEventArg.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\Decoder.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\Encoder.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\LSTMAttentionDecoderCell.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\LSTMCell.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\LSTMContextDecoderCell.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\Optimizer.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\Seq2Seq.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\SimpleTranslator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\LSTM\Seq2Seq\SimpleTranslator.designer.cs">
+      <DependentUpon>SimpleTranslator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\LSTM\Seq2Seq\Tools\ComputeGraph.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\Tools\EigenvalueDecomposition.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\Tools\Matrix.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\Tools\RandomGenerator.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\Tools\SingularValueDecomposition.cs" />
+    <Compile Include="AI\LSTM\Seq2Seq\Tools\WeightMatrix.cs" />
+    <Compile Include="AI\Mathematic\ComparableTuple2.cs" />
+    <Compile Include="AI\Mathematic\EquationsSolverForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Mathematic\EquationsSolverForm.designer.cs">
+      <DependentUpon>EquationsSolverForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Mathematic\LinearEquationParser.cs" />
+    <Compile Include="AI\Mathematic\LinearEquationParserStatusInterpreter.cs" />
+    <Compile Include="AI\Mathematic\LinearEquationSolver.cs" />
+    <Compile Include="AI\Mathematic\Properties\AssemblyInfo.cs" />
+    <Compile Include="AI\Mathematic\Properties\Resources.Designer.cs" />
+    <Compile Include="AI\Mathematic\Properties\Settings.Designer.cs" />
+    <Compile Include="AI\Mathematic\Sparse2DMatrix.cs" />
+    <Compile Include="AI\Mathematic\SparseArray.cs" />
+    <Compile Include="AI\NeuralNet\CryptoRandom.cs" />
+    <Compile Include="AI\NeuralNet\Dendrite.cs" />
+    <Compile Include="AI\NeuralNet\Display.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\NeuralNet\Display.Designer.cs">
+      <DependentUpon>Display.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\NeuralNet\Layer.cs" />
+    <Compile Include="AI\NeuralNet\NetworkHelper.cs" />
+    <Compile Include="AI\NeuralNet\NeuralNetwork.cs" />
+    <Compile Include="AI\NeuralNet\Neuron.cs" />
+    <Compile Include="AI\Text_To_Speech.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Text_To_Speech.Designer.cs">
+      <DependentUpon>Text_To_Speech.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Convert\CSVFile.cs" />
+    <Compile Include="CreateApp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CreateApp.Designer.cs">
+      <DependentUpon>CreateApp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Diagram\Horizontal\CircleNode.cs" />
+    <Compile Include="Diagram\Horizontal\Horizontal.cs" />
+    <Compile Include="Diagram\Horizontal\IDrawable.cs" />
+    <Compile Include="Diagram\Horizontal\TreeNode.cs" />
+    <Compile Include="Diagram\Sunburst\SunburstView.cs" />
+    <Compile Include="EngineForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EngineForm.Designer.cs">
+      <DependentUpon>EngineForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgram.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgram.Designer.cs">
+      <DependentUpon>FormProgram.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GraphicChart\Istogram.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GraphicChart\Istogram.Designer.cs">
+      <DependentUpon>Istogram.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GraphicChart\tSNE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GraphicChart\tSNE.Designer.cs">
+      <DependentUpon>tSNE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Image\ImageProcessingText.cs" />
+    <Compile Include="Menu\Operation.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Selenium\IntelliSel.cs" />
+    <Compile Include="ServerClient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServerClient.Designer.cs">
+      <DependentUpon>ServerClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Site\SiteMap.cs" />
+    <Compile Include="Util\TableManager.cs" />
+    <Compile Include="Util\TreeManager.cs" />
+    <EmbeddedResource Include="AI\Classification\Bayes\BayesClassifier.resx">
+      <DependentUpon>BayesClassifier.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\DiscoverClusters.resx">
+      <DependentUpon>DiscoverClusters.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\frmImageSegmentation.resx">
+      <DependentUpon>frmImageSegmentation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\frmPresenter.resx">
+      <DependentUpon>frmPresenter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\frmText.resx">
+      <DependentUpon>frmText.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\frmVisualization.resx">
+      <DependentUpon>frmVisualization.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\frmWords.resx">
+      <DependentUpon>frmWords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\ImageClassifier.resx">
+      <DependentUpon>ImageClassifier.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\ImageReverse.resx">
+      <DependentUpon>ImageReverse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\ImageSegmentation.resx">
+      <DependentUpon>ImageSegmentation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\UserControl1.resx">
+      <DependentUpon>UserControl1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Classification\KMeans\VisualColumn.resx">
+      <DependentUpon>VisualColumn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\LSTM\Seq2Seq\SimpleTranslator.resx">
+      <DependentUpon>SimpleTranslator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Mathematic\EquationsSolverForm.resx">
+      <DependentUpon>EquationsSolverForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Mathematic\Properties\Resources.resx" />
+    <EmbeddedResource Include="CreateApp.resx">
+      <DependentUpon>CreateApp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EngineForm.resx">
+      <DependentUpon>EngineForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GraphicChart\Istogram.resx">
+      <DependentUpon>Istogram.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="AI\Classification\Bayes\BayesClassifier.zip" />
+    <None Include="AI\Mathematic\Properties\Settings.settings" />
+    <None Include="OpenTK.dll.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="tessdata\eng.cube.bigrams" />
+    <None Include="tessdata\eng.cube.fold" />
+    <None Include="tessdata\eng.cube.lm" />
+    <None Include="tessdata\eng.cube.nn" />
+    <None Include="tessdata\eng.cube.params" />
+    <None Include="tessdata\eng.cube.size" />
+    <None Include="tessdata\eng.cube.word-freq" />
+    <None Include="tessdata\eng.tesseract_cube.nn" />
+    <None Include="tessdata\eng.traineddata" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AI\Classification\Bayes\BayesClassifier.html" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_1 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_10 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_11 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_11 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_12 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_12 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_13 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_13 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_14 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_14 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_15 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_15 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_16 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_16 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_17 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_17 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_18 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_18 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_19 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_19 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_2 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_20 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_20 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_21 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_21 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_22 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_22 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_23 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_23 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_24 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_24 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_25 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_25 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_26 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_26 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_27 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_27 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_28 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_28 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_29 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_29 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_3 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_30 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_30 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_31 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_32 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_33 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_34 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_35 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_36 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_37 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_38 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_39 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_4 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_40 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_41 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_42 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_43 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_44 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_45 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_46 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_47 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_48 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_49 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_5 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_50 - Company.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_51 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_52 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_53 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_54 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_55 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_56 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_57 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_58 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_59 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_6 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_60 - Music.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_7 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_8 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Dataset\Article_9 - NBA.txt" />
+    <Content Include="AI\Classification\KMeans\Data\image_1.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_10.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_11.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_12.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_13.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_14.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_15.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_16.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_17.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_18.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_19.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_2.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_20.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_21.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_22.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_23.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_24.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_25.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_26.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_27.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_28.JPG" />
+    <Content Include="AI\Classification\KMeans\Data\image_29.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_3.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_30.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_31.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_32.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_33.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_34.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_35.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_36.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_37.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_38.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_39.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_4.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_40.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_41.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_42.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_43.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_44.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_45.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_5.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_6.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_7.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_8.jpg" />
+    <Content Include="AI\Classification\KMeans\Data\image_9.jpg" />
+    <Content Include="AI\LSTM\Seq2Seq\ar.txt" />
+    <Content Include="AI\LSTM\Seq2Seq\en.txt" />
+    <Content Include="Drivers\chromedriver.exe" />
+    <Content Include="Resources\Add.png" />
+    <Content Include="Resources\Close.png" />
+    <Content Include="Selenium\Commands.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Site\Alibaba\" />
+    <Folder Include="Site\AliExprex\" />
+    <Folder Include="Site\Amazon\" />
+    <Folder Include="Site\Facebook\" />
+    <Folder Include="Site\Google\" />
+    <Folder Include="Site\Instagram\" />
+    <Folder Include="Site\Investing\" />
+    <Folder Include="Site\Linkedin\" />
+    <Folder Include="Site\Microsoft\" />
+    <Folder Include="Site\StakeOverflow\" />
+    <Folder Include="Site\Twitter\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\Tesseract.4.1.1\build\Tesseract.targets" Condition="Exists('..\packages\Tesseract.4.1.1\build\Tesseract.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Questo progetto fa riferimento a uno o più pacchetti NuGet che non sono presenti in questo computer. Usare lo strumento di ripristino dei pacchetti NuGet per scaricarli. Per altre informazioni, vedere http://go.microsoft.com/fwlink/?LinkID=322105. Il file mancante è {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Tesseract.4.1.1\build\Tesseract.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Tesseract.4.1.1\build\Tesseract.targets'))" />
+    <Error Condition="!Exists('..\packages\Selenium.Chrome.WebDriver.85.0.0\build\Selenium.Chrome.WebDriver.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Selenium.Chrome.WebDriver.85.0.0\build\Selenium.Chrome.WebDriver.targets'))" />
+    <Error Condition="!Exists('..\packages\Selenium.Firefox.WebDriver.0.27.0\build\Selenium.Firefox.WebDriver.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Selenium.Firefox.WebDriver.0.27.0\build\Selenium.Firefox.WebDriver.targets'))" />
+  </Target>
+  <Import Project="..\packages\Selenium.Chrome.WebDriver.85.0.0\build\Selenium.Chrome.WebDriver.targets" Condition="Exists('..\packages\Selenium.Chrome.WebDriver.85.0.0\build\Selenium.Chrome.WebDriver.targets')" />
+  <Import Project="..\packages\Selenium.Firefox.WebDriver.0.27.0\build\Selenium.Firefox.WebDriver.targets" Condition="Exists('..\packages\Selenium.Firefox.WebDriver.0.27.0\build\Selenium.Firefox.WebDriver.targets')" />
+</Project>

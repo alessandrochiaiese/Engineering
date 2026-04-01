@@ -1,0 +1,16 @@
+CREATE TABLE [dbo].[opedali_italiani](
+   [ANNO]                  INTEGER  NOT NULL PRIMARY KEY 
+  ,[CODICE_REGIONE]        INTEGER  NOT NULL
+  ,[DENOMINAZIONE_REGIONE] VARCHAR(21) NOT NULL
+  ,[CODICE_AZIENDA]        INTEGER  NOT NULL
+  ,[DENOMINAZIONE_AZIENDA] VARCHAR(40) NOT NULL
+  ,[INDIRIZZO]             VARCHAR(39) NOT NULL
+  ,[CAP]                   INTEGER  NOT NULL
+  ,[COMUNE]                VARCHAR(29) NOT NULL
+  ,[SIGLA_PROVINCIA]       VARCHAR(2) NOT NULL
+  ,[TELEFONO]              VARCHAR(12)
+  ,[FAX]                   VARCHAR(12)
+  ,[EMAIL]                 VARCHAR(43)
+  ,[SITO_WEB]              VARCHAR(27)
+  ,[PARTITA_IVA]           INTEGER 
+);

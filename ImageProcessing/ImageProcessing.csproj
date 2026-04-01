@@ -1,0 +1,220 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EmguCV.3.1.0.1\build\EmguCV.props" Condition="Exists('..\packages\EmguCV.3.1.0.1\build\EmguCV.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{167299B3-A2DD-415C-9576-A1337E57E678}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ImageProcessing</RootNamespace>
+    <AssemblyName>ImageProcessing</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Emgu.CV.UI, Version=3.1.0.2282, Culture=neutral, PublicKeyToken=7281126722ab4438, processorArchitecture=MSIL">
+      <HintPath>..\packages\EmguCV.3.1.0.1\lib\net30\Emgu.CV.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Emgu.CV.UI.GL, Version=3.1.0.2282, Culture=neutral, PublicKeyToken=7281126722ab4438, processorArchitecture=MSIL">
+      <HintPath>..\packages\EmguCV.3.1.0.1\lib\net30\Emgu.CV.UI.GL.dll</HintPath>
+    </Reference>
+    <Reference Include="Emgu.CV.World, Version=3.1.0.2282, Culture=neutral, PublicKeyToken=7281126722ab4438, processorArchitecture=MSIL">
+      <HintPath>..\packages\EmguCV.3.1.0.1\lib\net30\Emgu.CV.World.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTK, Version=1.1.0.0, Culture=neutral, PublicKeyToken=bad199fe84eb3df4, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenTK.1.1.2225.0\lib\net20\OpenTK.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTK.GLControl, Version=1.1.0.0, Culture=neutral, PublicKeyToken=bad199fe84eb3df4, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenTK.GLControl.1.1.2225.0\lib\net20\OpenTK.GLControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="ZedGraph, Version=5.1.5.28844, Culture=neutral, PublicKeyToken=02a83cbd123fcd60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZedGraph.5.1.5\lib\ZedGraph.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DigitRecognitionSVM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DigitRecognitionSVM.designer.cs">
+      <DependentUpon>DigitRecognitionSVM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCapture.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCapture.designer.cs">
+      <DependentUpon>FormCapture.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCC.designer.cs">
+      <DependentUpon>FormCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCCStats.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCCStats.designer.cs">
+      <DependentUpon>FormCCStats.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCharactSegmentation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCharactSegmentation.designer.cs">
+      <DependentUpon>FormCharactSegmentation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormContours.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormContours.designer.cs">
+      <DependentUpon>FormContours.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormContoursSort.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormContoursSort.designer.cs">
+      <DependentUpon>FormContoursSort.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCropCC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCropCC.designer.cs">
+      <DependentUpon>FormCropCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCropImage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCropImage.designer.cs">
+      <DependentUpon>FormCropImage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEdgeDetection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEdgeDetection.designer.cs">
+      <DependentUpon>FormEdgeDetection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormFaceDetection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFaceDetection.designer.cs">
+      <DependentUpon>FormFaceDetection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormFrameCapture.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFrameCapture.designer.cs">
+      <DependentUpon>FormFrameCapture.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormImageBlending.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormImageBlending.designer.cs">
+      <DependentUpon>FormImageBlending.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormImageOverlay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormImageOverlay.designer.cs">
+      <DependentUpon>FormImageOverlay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLoadAllFrames.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLoadAllFrames.designer.cs">
+      <DependentUpon>FormLoadAllFrames.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMeanshift.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMeanshift.designer.cs">
+      <DependentUpon>FormMeanshift.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormParameters.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormParameters.designer.cs">
+      <DependentUpon>FormParameters.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormShapeDetection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormShapeDetection.designer.cs">
+      <DependentUpon>FormShapeDetection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ImageProcessing.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="OpenTK.dll.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Questo progetto fa riferimento a uno o più pacchetti NuGet che non sono presenti in questo computer. Usare lo strumento di ripristino dei pacchetti NuGet per scaricarli. Per altre informazioni, vedere http://go.microsoft.com/fwlink/?LinkID=322105. Il file mancante è {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EmguCV.3.1.0.1\build\EmguCV.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EmguCV.3.1.0.1\build\EmguCV.props'))" />
+    <Error Condition="!Exists('..\packages\EmguCV.3.1.0.1\build\EmguCV.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EmguCV.3.1.0.1\build\EmguCV.targets'))" />
+  </Target>
+  <Import Project="..\packages\EmguCV.3.1.0.1\build\EmguCV.targets" Condition="Exists('..\packages\EmguCV.3.1.0.1\build\EmguCV.targets')" />
+</Project>

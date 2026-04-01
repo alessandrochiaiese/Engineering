@@ -1,0 +1,9 @@
+﻿CREATE TYPE tipo_indirizzo AS TABLE   
+(
+	id_tipo_indirizzo INTEGER IDENTITY(1,1) NOT NULL,
+	via NVARCHAR(MAX) NOT NULL,
+	citta NVARCHAR(MAX) NOT NULL,
+	provincia NVARCHAR(MAX) NOT NULL,
+	cap NVARCHAR(MAX) NOT NULL,
+	nazione NVARCHAR(MAX) NOT NULL
+);  

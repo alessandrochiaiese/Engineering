@@ -1,0 +1,13 @@
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A50','tangenziali Ovest di Milano','west bypass road','Milano');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A51','tangenziali Est di Milano','east bypass road','Milano');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A52','tangenziali Nord di Milano','north bypass road','Milano');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A54','tangenziali di Pavia',NULL,'Pavia');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A55','tangenziali Nord e Sud di Torino','north and south bypass roads','Torino');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A56','tangenziali di Napoli',NULL,'napoli');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A57','tangenziali di Venezia',NULL,'Venezia');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A58','tangenziali Est Esterna di Milano',NULL,'Milano');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A59','tangenziali di Como',NULL,'Como');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A60','tangenziali di Varese',NULL,'Varese');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('A90','Grande Raccordo Anulare�di Roma','Great Ring Road of Rome','Roma');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('RA1','tangenziali di Bologna',NULL,'Bologna');
+INSERT INTO tangenziali(Codice, Denominazione_it, Denominazione_en, Citta) VALUES ('RA15','tangenziali di Catania','Catania s Ring Road West','Catania');

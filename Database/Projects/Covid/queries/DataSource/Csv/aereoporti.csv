@@ -1,0 +1,125 @@
+Regione,Città,Codice_IATA,Codice_ICAO,Certificazione,Tipo
+Abruzzo,Pescara,PSR,LIBP,ENAC,Civile
+Abruzzo,L'Aquila-Parchi,,,ENAC,Civile
+Calabria,Lamezia Terme,SUF,LICA,ENAC,Civile
+Calabria,Reggio Calabria,REG,LICR,ENAC,Civile
+Calabria,Crotone,,,ENAC,Civile
+Calabria,Scalea,LICK,,,Civile
+Calabria,Vibo Valentia,LIBJ,,,Militare
+Campania,Napoli-Capodichino,NAP,LIRN,ENAC,Civile
+Campania,Salerno-Costa d'Amalfi,QSR,LIRI,ENAC,Civile
+Campania,Capua,LIAU,,ENAC,Civile
+Campania,Benevento-Olivola,LIRO,,,Militare
+Campania,Casera-Grazzanise,QTC,LIRM,,Militare
+Emilia-Romagna,Bologna-Borgo Panigale,BLQ,LIPE,ENAC,Civile
+Emilia-Romagna,Parma,PMF,LIMP,ENAC,Civile
+Emilia-Romagna,Rimini-Miramare,RMI,LIPR,ENAC,Civile
+Emilia-Romagna,Carpi-Budrione,LIDU,,ENAC,Civile
+Emilia-Romagna,Ferrara-San Luca,LIPF,,ENAC,Civile
+Emilia-Romagna,Lugo,LIDG,,ENAC,Civile
+Emilia-Romagna,Modena,ZMO,LIPM,ENAC,Civile
+Emilia-Romagna,Pavullo nel Frignano,LIDP,,ENAC,Civile
+Emilia-Romagna,Prati Vecchi d'Aguscello,LIDV,,ENAC,Civile
+Emilia-Romagna,Ravenna,RAN,LIDR,ENAC,Civile
+Emilia-Romagna,Reggio Emilia,LIDE,,ENAC,Civile
+Emilia-Romagna,Cervia-Pidignano,LIPC,,,Civile
+Emilia-Romagna,Piacenza-San Damiano,LIMS,,,Civile
+Emilia-Romagna,Poggio Renatico,LIVK,,,Civile
+Friuli Venezia Giulia,Trieste-Ronchi dei Legionari,TRS,LIPQ,ENAC,Civile
+Friuli Venezia Giulia,Udine-Campoformido,UD CAMPOFR,LIPD,ENAC,Civile
+Friuli Venezia Giulia,Gorizia,LIPG,,ENAC,Civile
+Friuli Venezia Giulia,Aviano,AVB,LIPA,,Civile
+Friuli Venezia Giulia,Casarsa,LIDK,,,Civile
+Friuli Venezia Giulia,Rivolto,RIV,LIPI,,Civile
+Friuli Venezia Giulia,Roma-Ciampino,CIA,LIRA,ENAC,Civile
+Lazio,Roma-Fiumicino,FCO,LIRF,ENAC,Civile
+Lazio,Aquino,LIAQ,,ENAC,Civile
+Lazio,Guidonia,LIRG,,ENAC,Civile
+Lazio,Latina,QLT,LIRL,ENAC,Civile
+Lazio,Rieti,QRT,LIQN,ENAC,Civile
+Lazio,Roma-Urbe,LIRU,,ENAC,Civile
+Lazio,Viterbo,VTR,LIRV,ENAC,Civile
+Lazio,Frosinone,QFR,LIRH,,Civile
+Lazio,Furbara,LIAR,,,Civile
+Lazio,Pratica di Mare,LIRE,,,Civile
+Lazio,Roma Centocelle,LIRC,,,Civile
+Liguria,Albenga-Riviera Airport,ALL,LIMG,ENAC,Civile
+Liguria,Genova-Sestri,GOA,LIMJ,ENAC,Civile
+Liguria,Sarzana-Luni,QLP,LIQW,ENAC,Civile
+Liguria,La Spezia Cadimare,,,ENAC,Civile
+Lombardia,Bergamo-Orio al Serio,LIME,,ENAC,Civile
+Lombardia,Brescia-Montichiari,LIPO,,ENAC,Civile
+Lombardia,Milano-Linate,LIML,,ENAC,Civile
+Lombardia,Milano-Malpensa,MXP,,ENAC,Civile
+Lombardia,Alzate Brianza,LILB,,ENAC,Civile
+Lombardia,Bresso,LIMB,,ENAC,Civile
+Lombardia,Calcinate del Pesce,LILC,,ENAC,Civile
+Lombardia,Cremona-Migliaro,LILR,,ENAC,Civile
+Lombardia,Mantova-Migliaretto,LIDM,,ENAC,Civile
+Lombardia,Valbrembo,LILV,,ENAC,Civile
+Lombardia,Varese-Venegono,QVA,LILN,ENAC,Civile
+Lombardia,Vergiate,LILG,,ENAC,Civile
+Lombardia,Voghera-Rivanazzano,LILH,,ENAC,Civile
+Lombardia,Brescia-Ghedi,LIPL,,,Civile
+Marche,Ancona-Falconare,AOI,LIPY,ENAC,Civile
+Marche,Fano,IT-FAO,LIDF,ENAC,Civile
+Piemonte,Cuneo-Levaldigi,CUF,LIMZ,ENAC,Civile
+Piemonte,Torino-Caselle,TRN,LIMF,ENAC,Civile
+Piemonte,Alessandria,LILA,,ENAC,Civile
+Piemonte,Biella-Cerrione,LILE,,ENAC,Civile
+Piemonte,Casale Monferrato,LILM,,ENAC,Civile
+Piemonte,Novi Ligure,LIMR,,ENAC,Civile
+Piemonte,Torino-Aeritalia,LIMA,,ENAC,Civile
+Piemonte,Vercelli,LILI,,ENAC,Civile
+Piemonte,Cameri,LIMN,,,Civile
+Piemonte,Venaria Reale,LILW,,,Civile
+Puglia,Bari-Palese,BRI,LIBD,ENAC,Civile
+Puglia,Brindici-Casale,BDS,LIBR,ENAC,Civile
+Puglia,Foggia,FOG,LIBF,ENAC,Civile
+Puglia,Taranto-Grottaglie,TAR,LIBG,ENAC,Civile
+Puglia,Lecce-San Cataldo,LINL,,ENAC,Civile
+Puglia,Amendola,LIBA,,,Civile
+Puglia,Gioia del Colle,LIBV,,,Civile
+Puglia,Lecce-Galatina,LCC,LIBN,,Civile
+Sardegna,Alghero-Ferilia,AHO,LIEA,ENAC,Civile
+Sardegna,Cagliari-Elmas,CAG,LIEE,ENAC,Civile
+Sardegna,Olbia-Costa Smeralda,OLB,LIEO,ENAC,Civile
+Sardegna,Decimomannu,DCI,LIED,,Civile
+Sardegna,Olbia-Venafiorita,LIEV,,,Civile
+Sardegna,Oristano-Fenosu,FNU,LIER,,Civile
+Sardegna,Tortolì-Arbatax,TTB,LIET,,Civile
+Sicilia,Catania-Fontanarossa,,,ENAC,Civile
+Sicilia,Comiso,,,ENAC,Civile
+Sicilia,Lampedusa,,,ENAC,Civile
+Sicilia,Palermo-Punta Raisi,,,ENAC,Civile
+Sicilia,Pantelleria,,,ENAC,Civile
+Sicilia,Trapani-Birgi,,,ENAC,Civile
+Sicilia,Palermo-Boccadifalco,LICP,,ENAC,Civile
+Sicilia,Sigonella,FLR,LICZ,,Civile
+Toscana,Firenze-Peretola,GRS,LIRS,ENAC,Civile
+Toscana,Grosseto,EBA,LIRJ,ENAC,Civile
+Toscana,Marina di Campo,PSA,LIRP,ENAC,Civile
+Toscana,Pisa-San Giusto,LIQB,,ENAC,Civile
+Toscana,Arezzo,LCV,LIQL,ENAC,Civile
+Toscana,Lucca-Tassignano,QMM,LILQ,ENAC,Civile
+Toscana,Siena-Ampugnano,SAY,LIQS,ENAC,Civile
+Toscana,Pontedera,LIAT,,,Civile
+Trentino-Alto Adige,Bolzano,BZO,LIPB,ENAC,Civile
+Trentino-Alto Adige,Trento-Mattarello,LIDT,,ENAC,Civile
+Trentino-Alto Adige,Dobbiaco,LIVD,,,Civile
+Umbria,Perugia,PEG,LIRZ,ENAC,Civile
+Umbria,Foligno,LIAF,,ENAC,Civile
+Valle d'Aosta,Aosta,AOT,LIMW,ENAC,Civile
+Veneto,Treviso-Sant'Angelo,TSF,LIPH,ENAC,Civile
+Veneto,Venezia-Marco Polo,VCE,LIPZ,ENAC,Civile
+Veneto,Verona-Villafranca,VRN,LIPX,ENAC,Civile
+Veneto,Asiago,LIDA,,ENAC,Civile
+Veneto,Belluno,BLX,LIDB,ENAC,Civile
+Veneto,Legnano,LIDL,,ENAC,Civile
+Veneto,Padova,QPA,LIPU,ENAC,Civile
+Veneto,Thiene,LIDH,,ENAC,Civile
+Veneto,Venezia-Lido,LIPV,,ENAC,Civile
+Veneto,Verona-Boscomantico,QBS,LIPN,ENAC,Civile
+Veneto,Ca'Negra,LIDC,,,Civile
+Veneto,Cortina d'Ampezzo-Fiames,LIDI,,,Civile
+Veneto,Treviso-Istrana,LIPS,,,Civile

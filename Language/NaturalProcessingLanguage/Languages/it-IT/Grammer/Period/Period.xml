@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<prop>
+  <principale>
+    <enunciativa>
+      <affermativa>verb_phrase is positive</affermativa>
+      <negativa>verb_phrase is negative</negativa>
+    </enunciativa>
+    <interrogativa>
+      <parziali>domanda?risposta completa</parziali>
+      <totali>domanda?risposta semplice(si|no)si|no</totali>
+      <disgiunte></disgiunte>
+      <retoriche>domanda?senza risposta</retoriche>
+    </interrogativa>
+    <esclamativa>emozioni|sensazioni!</esclamativa>
+    <volitiva>
+      <imper></imper>
+      <esortativa></esortativa>
+      <concessiva></concessiva>
+      <desiderativa></desiderativa>
+    </volitiva>
+  </principale>
+  <secondaria>
+    <soggettiva>
+      <esplicita>che + indic.||congtv.</esplicita>
+      <implicita>di + inf.</implicita>
+    </soggettiva>
+    <oggettiva>
+      <esplicita></esplicita>
+      <implicita></implicita>
+    </oggettiva>
+    <relativa>
+      <esplicita>pron. rel. + indic.||congtv.||cond.</esplicita>
+      <implicita>part. pres.|| part. pass.</implicita>
+    </relativa>
+    <finale>
+      <esplicita>perchè||affinche... + congtv.</esplicita>
+      <implicita>per||di||a + inf.</implicita>
+    </finale>
+    <casuale>
+      <esplicita>perchè|| poichè... + indic.</esplicita>
+      <implicita>part. pass.|| (gerund. sempl. || gerund. comp.)</implicita>
+    </casuale>
+    <consecutiva>
+      <esplicita>cvosì||tanto... che + indic.</esplicita>
+      <implicita>da + inf.</implicita>
+    </consecutiva>
+    <temporale>
+      <esplicita>cong.||loc. temp. + indic.</esplicita>
+      <implicita>inf.||gerund.</implicita>
+    </temporale>
+    <concessiva>
+      <esplicita>benchè|| nonostante... + congtv.</esplicita>
+      <implicita>(pure + gerund)||(benchè||sebbene||pur + part. pass.)</implicita>
+    </concessiva>
+    <condizionale>
+      <esplicita>se + indic. || congtv</esplicita>
+      <implicita>gerund.</implicita>
+    </condizionale>
+    <modale>
+      <esplicita>come|| quasi|| che + indic.|| congtv.|| cond.</esplicita>
+      <implicita>gerund.|| (con|| a+ inf.)</implicita>
+    </modale>
+    <comparativa>
+      <esplicita>di quanto|| piuttosto che... + indic.</esplicita>
+      <implicita>che + inf.</implicita>
+    </comparativa>
+    <avversativa>
+      <esplicita>mentre|| laddove + ind.</esplicita>
+    </avversativa>
+    <strumentale>
+      <implicita>gerund.||( con + art. + inf.)</implicita>
+    </strumentale>
+    <interr_indiretta>
+      <esplicita>indic.|| congtv. || cond.</esplicita>
+      <implicita>inf.</implicita>
+    </interr_indiretta>
+  </secondaria>
+  <coordinante>
+    <copulativa></copulativa>
+    <avversativa></avversativa>
+    <disgiunmtiva></disgiunmtiva>
+    <conclusiva></conclusiva>
+    <dichiarativa></dichiarativa>
+    <correlativa></correlativa>
+    <coordinate>
+      <asindeto/>
+      <polisindeto/>
+    </coordinate>
+  </coordinante>
+</prop>

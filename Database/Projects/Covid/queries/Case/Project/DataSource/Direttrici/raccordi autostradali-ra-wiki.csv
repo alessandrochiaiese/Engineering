@@ -1,0 +1,40 @@
+Simbolo,Connessione
+RA1,A1
+RA1,A13
+RA1,A14
+RA2,A3
+RA2,Avellino
+RA3,A1
+RA4,A3
+RA4,Reggio Calabria
+RA4,SS106
+RA5,A3
+RA5,Potenza
+RA6,A1
+RA6,Perugia
+RA7,A7
+RA7,Tangenziale di Pavia
+RA8,A13
+RA8,Ferrara
+RA8,Porto Garibaldi
+RA9,A16
+RA9,Benevento
+RA10,Torino
+RA10,A55
+RA10,Aereoporto di Torino
+RA11,Ascoli
+RA11,A14
+RA11,Porto d'Ascoli
+RA12,A25
+RA12,Chieti
+RA12,A14
+RA12,Pescara
+RA13,A4
+RA13,SS202
+RA14,RA13
+RA14,Fernetti
+RA15,A18
+RA15,A19
+RA15,Aut CT-SR
+RA16,A28
+RA16,SS13

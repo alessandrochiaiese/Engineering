@@ -1,0 +1,319 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{458FFC0E-CE92-48C8-AE1E-1CC448F0F75F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Language</RootNamespace>
+    <AssemblyName>Language</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="HtmlAgilityPack, Version=1.11.28.0, Culture=neutral, PublicKeyToken=bd319b19eaf3b43a, processorArchitecture=MSIL">
+      <HintPath>..\packages\HtmlAgilityPack.1.11.28\lib\Net45\HtmlAgilityPack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.JScript" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationProgrammingLanguage.cs" />
+    <Compile Include="MarkupLanguage\DocumentObjectModel.cs" />
+    <Compile Include="MarkupLanguage\eXtensibleMarkupLanguage.cs" />
+    <Compile Include="MarkupLanguage\HyperTextMarkupLanguage.cs" />
+    <Compile Include="MarkupLanguage\Parser.cs" />
+    <Compile Include="NaturalProcessingLanguage\Attributes\AttributeType.cs" />
+    <Compile Include="NaturalProcessingLanguage\Attributes\FeatureAttribute.cs" />
+    <Compile Include="NaturalProcessingLanguage\Attributes\LabelAttribute.cs" />
+    <Compile Include="NaturalProcessingLanguage\Attributes\MainAttribute.cs" />
+    <Compile Include="NaturalProcessingLanguage\Attributes\Property.cs" />
+    <Compile Include="NaturalProcessingLanguage\Attributes\StringFeatureAttribute.cs" />
+    <Compile Include="NaturalProcessingLanguage\Attributes\StringProperty.cs" />
+    <Compile Include="NaturalProcessingLanguage\Attributes\StringType.cs" />
+    <Compile Include="NaturalProcessingLanguage\Attributes\TypeDescription.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\BagOfWord.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\BiGram.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\LatentSemanticIndexing.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\OneHotEncoding.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\QueryExpansion.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\TermDocument.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\TermDocumentQuery.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\TermFrequency.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\TermFrequencyInverseDocumentFrequency.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\Util.cs" />
+    <Compile Include="NaturalProcessingLanguage\InformationRetrival\WordFrequency.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\Article.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\Dictionary.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\en-EN\English.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Dictionary\RepublicaDictionary.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Dictionary\Vocabulary.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\ContextFreeGrammer.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Adjective.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Adverb.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Article.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Conjuction.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Noun.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Preposition.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Pronoun.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\ConjuctionVerbs.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\GetVerbConjugationOnWeb.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\Verb.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Period\Period.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Prefix.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Lemma\EncodeWord.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Proposition.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Sentence.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Suffix.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\Italian.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\ItalianSteamming.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\it-IT\SequenceClassification.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\ItalianDictionary.cs" />
+    <Compile Include="NaturalProcessingLanguage\Languages\Word.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\Cleaning.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\EverGrowingDictionary.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\Lemmatization.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\Recognization.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\Steammin\Among.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\Steammin\EnglishStemmer.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\Steammin\PorterStemmer.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\Steammin\Snowball.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\Steammin\Steamming.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\Tokenization.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\WordProcessing.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\WordsFilter\StopWordFilter.cs" />
+    <Compile Include="NaturalProcessingLanguage\Processing\WordsFilter\StopWords.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\CoreferenceResolution.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\MachineTranslation.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NamedEntityRecognition.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingGeneration\DiscourseGeneration.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingGeneration\DocumentStructuring.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingGeneration\LexicalChoice.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingGeneration\Realization.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingGeneration\SentenceGeneration.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingGeneration\SpeechSynthesis.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\DialogueAgents.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\EntityDetection.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\InformationExtraction.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\LexicalAnalysis.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\QuestionAnswering.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\RelationExtraction.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\SemanticParsing.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\SentimentAnalysis.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\SpeechRecognition.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarization.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\Grader.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\Highlighter.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\SummarizedDocument.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\Summarizer.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\SummarizerArguments.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\SyntacticalAnalysis.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\TopicClassification.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\PartOfSpeechTagging.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\SyntacticParsing.cs" />
+    <Compile Include="NaturalProcessingLanguage\Type\TextCategorization.cs" />
+    <Compile Include="ProgrammingLanguage\Compilers\CodeDOMCompilers.cs" />
+    <Compile Include="ProgrammingLanguage\Compilers\CSharpFunctionCompiler.cs" />
+    <Compile Include="ProgrammingLanguage\Compilers\ExpressionCompiler.cs" />
+    <Compile Include="ProgrammingLanguage\Compilers\ILCompiler.cs" />
+    <Compile Include="ProgrammingLanguage\Compilers\JavaScriptExpressionCompiler.cs" />
+    <Compile Include="ProgrammingLanguage\Compilers\SchemeExpressionCompiler.cs" />
+    <Compile Include="ProgrammingLanguage\Evaluators\ArithmeticEvaluator.cs" />
+    <Compile Include="ProgrammingLanguage\Evaluators\CatEvaluator.cs" />
+    <Compile Include="ProgrammingLanguage\Evaluators\Evaluator.cs" />
+    <Compile Include="ProgrammingLanguage\Evaluators\JavaScriptEvaluator.cs" />
+    <Compile Include="ProgrammingLanguage\Evaluators\JsonObject.cs" />
+    <Compile Include="ProgrammingLanguage\Evaluators\PostfixCalculator.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\ArithmeticGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\CatGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\CSharpExprGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\CSharpLiteralsGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\CSVGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\ILGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\JavaScriptGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\JsonGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\SchemeGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\SExpressionGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Grammars\SharedGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Parsing\Grammar.cs" />
+    <Compile Include="ProgrammingLanguage\Parsing\ParserState.cs" />
+    <Compile Include="ProgrammingLanguage\Parsing\ParseTree.cs" />
+    <Compile Include="ProgrammingLanguage\Parsing\Rule.cs" />
+    <Compile Include="ProgrammingLanguage\Printers\JavaScriptSourcePrinter.cs" />
+    <Compile Include="ProgrammingLanguage\Printers\Printer.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\CalculatorGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\CGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\Circuits.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\CssGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\Currying.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\DoxygenGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\HtmlGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\JavaGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\LeftRecursion.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\ListFusion.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\LuaGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\ObserverPattern.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\PPGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\PythonGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\RTFGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\ScalaGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\SECDMachine.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\TabDelimitedGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Sandbox\XmlGrammar.cs" />
+    <Compile Include="ProgrammingLanguage\Test.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\ArithmeticTests.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\CatTests.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\CodeDOMCompilerTests.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\CodeProjectArticleSnippets.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\CSharpFunctionCompilerTests.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\GrammarTest.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\ILTests.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\JavaScriptCompilerTests.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\JavaScriptTests.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\JsonTests.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\SchemeTests.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\SExprTests.cs" />
+    <Compile Include="ProgrammingLanguage\Tests\UnifierTests.cs" />
+    <Compile Include="ProgrammingLanguage\Theory\EmbeddedLambdaCalculus.cs" />
+    <Compile Include="ProgrammingLanguage\Theory\EmbeddedScheme.cs" />
+    <Compile Include="ProgrammingLanguage\Theory\SKCalculus.cs" />
+    <Compile Include="ProgrammingLanguage\Transformers\JavaScriptTransformer.cs" />
+    <Compile Include="ProgrammingLanguage\Transformers\TreeTransformer.cs" />
+    <Compile Include="ProgrammingLanguage\Utilities\Extensions.cs" />
+    <Compile Include="ProgrammingLanguage\Utilities\List.cs" />
+    <Compile Include="ProgrammingLanguage\Utilities\Primitives.cs" />
+    <Compile Include="ProgrammingLanguage\Utilities\Unifier.cs" />
+    <Compile Include="ProgrammingLanguage\Utilities\Utilities.cs" />
+    <Compile Include="ProgrammingLanguage\Utilities\VarBindings.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="NaturalProcessingLanguage\Languages\en-EN\Gram\StopWord.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\en-EN\Gram\Word.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\en-EN\Sentiment\negative-words.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\en-EN\Sentiment\positive-words.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Dictionary\AbbrClassification%28Word%29.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Dictionary\Abbreviazioni.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Dictionary\Dictio=abbr.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Dictionary\README.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Dictionary\RepublicaDictionaryWord.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Dictionary\RepublicaDizionarioParola - Originale - Body.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Dictionary\RepublicaDizionarioParola - Originale.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Dictionary\RepublicaDizionarioParola.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\MorfologyWord.xml" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\Infinite.6614.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\Infinite.996.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\Infinite.Stemmin.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\VerbConjugable.43.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\VerbConjugable.xml" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\VerbConjuged.2057040.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\VerbConjuged.3938882.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\VerbConjuged.Tokens.3938882.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\PartsOfSpeech\Verb\VerbEncode.2057040.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Period\Period.xml" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Gram\ClusterGram.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Gram\StopWord.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Gram\Word.376299 - Backup.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Gram\Word.376299.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Gram\Word.86644.data.sql" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Gram\Word.86644.sql" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Gram\Word.90601.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Gram\Word.Numb.90601.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Gram\Word.Token.90601.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Lemma\gramlemma.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Lemma\gramlemmaEncode.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Lemma\gramword.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Lemma\lemmagram.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Grammer\Sentence\Logic.xml" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\PorterStemmer.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Sentiment\negative-words.en.it.txt" />
+    <Content Include="NaturalProcessingLanguage\Languages\it-IT\Sentiment\positive-words.en.it.txt" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\bg.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\ca.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\cs.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\cy.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\da.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\de.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\el.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\en.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\eo.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\es.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\et.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\eu.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\fi.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\fr.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\ga.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\gl.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\he.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\hu.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\ia.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\id.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\is.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\it.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\lv.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\mi.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\ms.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\mt.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\nl.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\nn.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\pl.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\pt.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\ro.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\ru.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\sv.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\tl.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\tr.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\uk.xml" />
+    <Content Include="NaturalProcessingLanguage\Type\NaturalProcessingUnderstanding\Summarizer\dics\yi.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Mathematic\Mathematic.csproj">
+      <Project>{049c0381-4c0e-42e9-afe4-563798c973d3}</Project>
+      <Name>Mathematic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PatternRecognition\PatternRecognition.csproj">
+      <Project>{0ba71201-e06c-44d2-b406-036316aa4f1c}</Project>
+      <Name>PatternRecognition</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Windows\Windows.csproj">
+      <Project>{4cb05952-01af-4a30-8ba5-57ccb671eecb}</Project>
+      <Name>Windows</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="NaturalProcessingLanguage\Preprocessing\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

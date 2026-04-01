@@ -1,0 +1,3 @@
+﻿namespace IntelligencBook.DataScience.Database
+{
+}

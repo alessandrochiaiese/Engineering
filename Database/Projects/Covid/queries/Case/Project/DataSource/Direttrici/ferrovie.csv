@@ -1,0 +1,531 @@
+Partenza,Destinazione,Proprietario,Tipo,Stato,Tipo_Tratta
+Torino,Milano,Stato,alta velocità,In uso,Linea
+Milano,Verona,Stato,alta velocità,In completamento,Linea
+Verona,Venezia,Stato,alta velocità,In completamento,Linea
+Venezia,Trieste,Stato,alta velocità,In progettazione,Linea
+Milano,Bologna,Stato,alta velocità,In uso,Linea
+Bologna,Firenze,Stato,alta velocità,In uso,Linea
+Firenze,Roma,Stato,alta velocità,In uso,Linea
+Roma,Napoli,Stato,alta velocità,In uso,Linea
+Napoli,Salerno,Stato,alta velocità,In uso,Linea
+Tortona/Novi Ligure,Genova,Stato,alta velocità,In costruzione,Linea
+Genova,Pisa,Stato,fondamentali,In uso,Linea
+Ancona,Lecce Adriatica,Stato,fondamentali,In uso,Linea
+Alessandria,Piacenza,Stato,fondamentali,In uso,Linea
+Bologna,Ancona,Stato,fondamentali,In uso,Linea
+Bologna,Firenze,Stato,fondamentali,In uso,Linea
+Domodossola,Milano,Stato,fondamentali,In uso,Linea
+Firenze,Pisa,Stato,fondamentali,In uso,Linea
+Pisa,Livorno Leopolda,Stato,fondamentali,In uso,Linea
+Firenze,Roma,Stato,fondamentali,In uso,Linea
+Gallarate,Laveno,Stato,fondamentali,In uso,Linea
+Genova,Ventimiglia,Stato,fondamentali,In uso,Linea
+Milano,Bologna,Stato,fondamentali,In uso,Linea
+Milano,Chiasso,Stato,fondamentali,In uso,Linea
+Milano,Venezia,Stato,fondamentali,In uso,Linea
+Milano,Genova,Stato,fondamentali,In uso,Linea
+Napoli,Foggia,Stato,fondamentali,In uso,Linea
+Napoli,Salerno,Stato,fondamentali,In uso,Linea
+Parma,La Spezia Pontremolese,Stato,fondamentali,In uso,Linea
+Udine,Tarvisio Pontebbana,Stato,fondamentali,In uso,Linea
+Roma,Ancona,Stato,fondamentali,In uso,Linea
+Roma,Formia,Stato,fondamentali,In uso,Linea
+Formia,Napoli,Stato,fondamentali,In uso,Linea
+Roma,Cassino,Stato,fondamentali,In uso,Linea
+Cassino,Napoli,Stato,fondamentali,In uso,Linea
+Tortona,Genova,Stato,fondamentali,In uso,Linea
+Roma,Livorno Tirrenica,Stato,fondamentali,In uso,Linea
+Salerno,Reggio Calabria,Stato,fondamentali,In uso,Linea
+Torino,Genova,Stato,fondamentali,In uso,Linea
+Torino,Milano,Stato,fondamentali,In uso,Linea
+Torino,Modane del Frejus,Stato,fondamentali,In uso,Linea
+Udine,Trieste,Stato,fondamentali,In uso,Linea
+Padova,Bologna,Stato,fondamentali,In uso,Linea
+Venezia,Trieste,Stato,fondamentali,In uso,Linea
+Venezia,Udine,Stato,fondamentali,In uso,Linea
+Verona,Bologna,Stato,fondamentali,In uso,Linea
+Verona,Brennero,Stato,fondamentali,In uso,Linea
+Alessandria,Cavallermaggiore,Stato,complementari,In uso,Linea
+Alessandria,Novara,Stato,complementari,In uso,Linea
+Novara,Arona,Stato,complementari,In uso,Linea
+Alessandria,Ovada,Stato,complementari,In uso,Linea
+Alessandria,Pavia,Stato,complementari,In uso,Linea
+Alessandria,San Giuseppe di Cairo,Stato,complementari,In uso,Linea
+Aosta,Chivasso,Stato,complementari,In uso,Linea
+Aosta,Pré Saint Didier,Stato,complementari,In uso,Linea
+AscoliPiceno,San Benedetto del Tronto,Stato,complementari,In uso,Linea
+Asti,Genova,Stato,complementari,In uso,Linea
+Avellino,Rocchetta Sant'Antonio,Stato,complementari,In uso,Linea
+Avezzano,Sora,Stato,complementari,In uso,Linea
+Sora,Roccasecca,Stato,complementari,In uso,Linea
+Bari,Taranto,Stato,complementari,In uso,Linea
+Barletta,Spinazzola,Stato,complementari,In uso,Linea
+Battipaglia,Potenza,Stato,complementari,In uso,Linea
+Potenza,Metaponto,Stato,complementari,In uso,Linea
+Belluno,Calalzo,Stato,complementari,In uso,Linea
+Belluno,Feltre,Stato,complementari,In uso,Linea
+Feltre,Treviso,Stato,complementari,In uso,Linea
+Benevento,Avellino,Stato,complementari,In uso,Linea
+Benevento,Campobasso,Stato,complementari,In uso,Linea
+Bergamo,Brescia,Stato,complementari,In uso,Linea
+Biella,Novara,Stato,complementari,In uso,Linea
+Bolzano,Merano,Stato,complementari,In uso,Linea
+Brescia,Cremona,Stato,complementari,In uso,Linea
+Cagliari,Golfo Aranci Marittima,Stato,complementari,In uso,Linea
+Caltanissetta,Agrigento,Stato,complementari,In uso,Linea
+Campiglia Marittima,Piombino Marittima,Stato,complementari,In uso,Linea
+Campobasso,Termoli,Stato,complementari,In uso,Linea
+Cancello,Avellino,Stato,complementari,In uso,Linea
+Carmagnola,Bra,Stato,complementari,In uso,Linea
+Casarsa,Portogruaro,Stato,complementari,In uso,Linea
+Castagnole,Asti,Stato,complementari,In uso,Linea
+Asti,Mortara,Stato,complementari,In uso,Linea
+Castelbolognese,Ravenna,Stato,complementari,In uso,Linea
+Catania,Caltagirone,Stato,complementari,In uso,Linea
+Caltagirone,Gela,Stato,complementari,In uso,Linea
+Cecina,Volterra,Stato,complementari,In uso,Linea
+Ceva,Ormea,Stato,complementari,In uso,Linea
+Chivasso,Alessandria,Stato,complementari,In uso,Linea
+Chivasso,Asti,Stato,complementari,In uso,Linea
+Civitanova Marche,Fabriano,Stato,complementari,In uso,Linea
+Colico,Chiavenna,Stato,complementari,In uso,Linea
+Como,Lecco,Stato,complementari,In uso,Linea
+Cosenza,Sibari,Stato,complementari,In uso,Linea
+Cremona,Mantova,Stato,complementari,In uso,Linea
+Cuneo,Limone,Stato,complementari,In uso,Linea
+Limone,Ventimiglia,Stato,complementari,In uso,Linea
+Cuneo,Mondovì,Stato,complementari,In uso,Linea
+Decimomannu,Iglesias,Stato,complementari,In uso,Linea
+Empoli,Siena,Stato,complementari,In uso,Linea
+Siena,Chiusi,Stato,complementari,In uso,Linea
+Faenza,Ravenna,Stato,complementari,In uso,Linea
+Ferrandina,Matera,Stato,complementari,In uso,Linea
+Ferrara,Ravenna,Stato,complementari,In uso,Linea
+Ravenna,Rimini,Stato,complementari,In uso,Linea
+Fidenza,Cremona,Stato,complementari,In uso,Linea
+Fidenza,Salsomaggiore Terme,Stato,complementari,In uso,Linea
+Firenze,Faenza,Stato,complementari,In uso,Linea
+Firenze,Pistoia,Stato,complementari,In uso,Linea
+Pistoia,Lucca,Stato,complementari,In uso,Linea
+Foggia,Manfredonia,Stato,complementari,In uso,Linea
+Foggia,Potenza,Stato,complementari,In uso,Linea
+Fortezza,Prato della Drava,Stato,complementari,In uso,Linea
+Gemona del Friuli,Pinzano,Stato,complementari,In uso,Linea
+Giulianova,Teramo,Stato,complementari,In uso,Linea
+Isernia,Campobasso,Stato,complementari,In uso,Linea
+Jonica,Tarant Reggio Calabria,Stato,complementari,In uso,Linea
+Lamezia Terme,Catanzaro Lido,Stato,complementari,In uso,Linea
+Lavezzola,Lugo,Stato,complementari,In uso,Linea
+Lecco,Bergamo,Stato,complementari,In uso,Linea
+Lecco,Sondrio,Stato,complementari,In uso,Linea
+Lucca,Aulla,Stato,complementari,In uso,Linea
+Lucca,Pisa,Stato,complementari,In uso,Linea
+Lucca,Viareggio,Stato,complementari,In uso,Linea
+Mantova,Monselice,Stato,complementari,In uso,Linea
+Messina,Siracusa,Stato,complementari,In uso,Linea
+Milano,Mortara,Stato,complementari,In uso,Linea
+Montebelluna,Camposampiero,Stato,complementari,In uso,Linea
+Monza,Lecco,Stato,complementari,In uso,Linea
+Monza,Molteno,Stato,complementari,In uso,Linea
+Novara,Gozzano,Stato,complementari,In uso,Linea
+Gozzano,Domodossola,Stato,complementari,In uso,Linea
+Novara,Luino,Stato,complementari,In uso,Linea
+Novara,Varallo,Stato,complementari,In uso,Linea
+Ozieri Chilivani,Porto Torres Marittima,Stato,complementari,In uso,Linea
+Padova,Bassano,Stato,complementari,In uso,Linea
+Palermo,Agrigento,Stato,complementari,In uso,Linea
+Agrigento,Porto Empedocle,Stato,complementari,In uso,Linea
+Palermo,Catania,Stato,complementari,In uso,Linea
+Palermo,Messina,Stato,complementari,In uso,Linea
+Palermo,Trapani,Stato,complementari,In uso,Linea
+Paola,Cosenza,Stato,complementari,In uso,Linea
+Parma,Brescia,Stato,complementari,In uso,Linea
+Pavia,Cremona,Stato,complementari,In uso,Linea
+Pavia,Mortara,Stato,complementari,In uso,Linea
+Mortara,Vercelli,Stato,complementari,In uso,Linea
+Pavia,Stradella,Stato,complementari,In uso,Linea
+Pergola,Fabriano,Stato,complementari,In uso,Linea
+Piacenza,Cremona,Stato,complementari,In uso,Linea
+Pisa,Collesalvetti,Stato,complementari,In uso,Linea
+Collesalvetti,Vada,Stato,complementari,In uso,Linea
+Pistoia,Bologna,Stato,complementari,In uso,Linea
+Ponte nelle Alpi,Conegliano,Stato,complementari,In uso,Linea
+Rocchetta Sant'Antonio,Gioia del Colle,Stato,complementari,In uso,Linea
+Roma,Albano Laziale,Stato,complementari,In uso,Linea
+Roma,Capranica,Stato,complementari,In uso,Linea
+Capranica,Viterbo,Stato,complementari,In uso,Linea
+Roma,Fiumicino,Stato,complementari,In uso,Linea
+Roma,Frascati,Stato,complementari,In uso,Linea
+Roma,Sulmona,Stato,complementari,In uso,Linea
+Sulmona,Pescara,Stato,complementari,In uso,Linea
+Roma,Velletri,Stato,complementari,In uso,Linea
+Rovigo,Chioggia,Stato,complementari,In uso,Linea
+Sacile,Pinzano,Stato,complementari,In uso,Linea
+Salerno,Mercato San Severino,Stato,complementari,In uso,Linea
+Santhià,Arona,Stato,complementari,In uso,Linea
+Santhià,Biella,Stato,complementari,In uso,Linea
+Savigliano,Saluzzo,Stato,complementari,In uso,Linea
+Saluzzo,Cuneo,Stato,complementari,In uso,Linea
+Seregno,CarnateUsmate,Stato,complementari,In uso,Linea
+Siena,Grosseto,Stato,complementari,In uso,Linea
+Siracusa,Canicattì,Stato,complementari,In uso,Linea
+Sulmona,Carpinone,Stato,complementari,In uso,Linea
+Taranto,Brindisi,Stato,complementari,In uso,Linea
+Terni,Sulmona,Stato,complementari,In uso,Linea
+Terontola,Perugia,Stato,complementari,In uso,Linea
+Perugia,Assisi,Stato,complementari,In uso,Linea
+Assisi,Foligno,Stato,complementari,In uso,Linea
+Terracina,Priverno,Stato,complementari,In uso,Linea
+Torino,Fossano,Stato,complementari,In uso,Linea
+Fossano,Savona,Stato,complementari,In uso,Linea
+Torino,Pinerolo,Stato,complementari,In uso,Linea
+Torre Annunziata,Castellammare di Stabia,Stato,complementari,In uso,Linea
+Castellammare di Stabia,Gragnano,Stato,complementari,In uso,Linea
+Tortona,NoviLigure,Stato,complementari,In uso,Linea
+Trento,Venezia,Stato,complementari,In uso,Linea
+Treviglio,Bergamo,Stato,complementari,In uso,Linea
+Treviglio,Cremona,Stato,complementari,In uso,Linea
+Treviso,Portogruaro,Stato,complementari,In uso,Linea
+Trofarello,Chieri,Stato,complementari,In uso,Linea
+Udine,Cervignano,Stato,complementari,In uso,Linea
+Vairano,Isernia,Stato,complementari,In uso,Linea
+Valtellina,,Stato,complementari,In uso,Linea
+Varese,Gallarate,Stato,complementari,In uso,Linea
+Varese,PortoCeresio,Stato,complementari,In uso,Linea
+Vercelli,Casale,Stato,complementari,In uso,Linea
+Casale,Valenza,Stato,complementari,In uso,Linea
+Verona,Legnago,Stato,complementari,In uso,Linea
+Legnago,Rovigo,Stato,complementari,In uso,Linea
+Verona,Mantova,Stato,complementari,In uso,Linea
+Mantova,Modena,Stato,complementari,In uso,Linea
+Vicenza,Schio,Stato,complementari,In uso,Linea
+Vicenza,Treviso,Stato,complementari,In uso,Linea
+Villamassargia,Carbonia,Stato,complementari,In uso,Linea
+Viterbo,Orte,Stato,complementari,In uso,Linea
+SettimoTorinese,Pont Canavese,GTT,,In uso,Linea
+Torino,Ceres,GTT,,In uso,Linea
+Brescia,Iseo,FNM,,In uso,Linea
+Iseo,Edolo,FNM,,In uso,Linea
+Milano,Saronno,FNM,,In uso,Linea
+Milano,Canzo,FNM,,In uso,Linea
+Canzo,Asso,FNM,,In uso,Linea
+Saronno,Como,FNM,,In uso,Linea
+Novara,Seregno,FNM,,In uso,Linea
+Saronno,Varese,FNM,,In uso,Linea
+Varese,Laveno,FNM,,In uso,Linea
+della Val Venosta,,SAD,,In uso,Linea
+della Val Pusteria,,SAD,,In uso,Linea
+Adria,Mestre,Stato,,In uso,Linea
+Udine,Cividale,Ferrovia Udine-Cividale,,In uso,Linea
+Bologna,Portomaggiore,FER,,In uso,Linea
+Casalecchio,Vignola,FER,,In uso,Linea
+Ferrara,Codigoro,FER,,In uso,Linea
+Modena,Sassuolo,FER,,In uso,Linea
+Parma,Suzzara,FER,,In uso,Linea
+Reggio Emilia,Ciano d'Enza,FER,,In uso,Linea
+Reggio Emilia,Guastalla,FER,,In uso,Linea
+Reggio Emilia,Sassuolo,FER,,In uso,Linea
+Suzzara,Ferrara,FER,,In uso,Linea
+Terni,Perugia,UM,,In uso,Linea
+Perugia,Sansepolcro,UM,,In uso,Linea
+Casentinese,,LFI,,In uso,Linea
+Arezzo,Sinalunga,LFI,,In uso,Linea
+Roma,Civitacastellana,ATAC,,In uso,Linea
+Civitacastellana,Viterbo,ATAC,,In uso,Linea
+Roma,Lido,ATAC,,In uso,Linea
+Sangritana,,Ferrovia Sangritana,,In uso,Linea
+Napoli,Piedimonte Matese,EAV,,In uso,Linea
+Benevento,Cancello,EAV,,In uso,Linea
+Napoli,Pozzuoli,EAV,,In uso,Linea
+Pozzuoli,Torregaveta,EAV,,In uso,Linea
+Napoli,Licola,EAV,,In uso,Linea
+Licola,Torregaveta,EAV,,In uso,Linea
+Foggia,Lucera,Ferrovie del Gargano,,In uso,Linea
+SanSevero,Peschici,Ferrovie del Gargano,,In uso,Linea
+Bari,Barletta,Ferrotramviaria,,In uso,Linea
+Bari,Casamassima,Ferrovie del Sud Est,,In uso,Linea
+Casamassima,Putignano,Ferrovie del Sud Est,,In uso,Linea
+Bari,Martina Franca,Ferrovie del Sud Est,,In uso,Linea
+Martina Franca,Taranto,Ferrovie del Sud Est,,In uso,Linea
+Casarano,Gallipoli,Ferrovie del Sud Est,,In uso,Linea
+Lecce,Otranto,Ferrovie del Sud Est,,In uso,Linea
+Maglie,Gagliano,Ferrovie del Sud Est,,In uso,Linea
+Martina Franca,Lecce,Ferrovie del Sud Est,,In uso,Linea
+Novoli,Gagliano,Ferrovie del Sud Est,,In uso,Linea
+Zollino,Gallipoli,Ferrovie del Sud Est,,In uso,Linea
+Bari,Matera,Ferrovie Appulo Lucane,,In uso,Linea
+Matera,Montalbano Jonico,Ferrovie Appulo Lucane,,In uso,Linea
+Altamura,Potenza,Ferrovie Appulo Lucane,,In uso,Linea
+Avigliano,Avigliano Città,Ferrovie Appulo Lucane,,In uso,Linea
+Circumetnea,,FCE,,In uso,Linea
+Napoli,Pompei,EAV,,In uso,Linea
+Pompei,Poggiomarino,EAV,,In uso,Linea
+Napoli,Ottaviano,EAV,,In uso,Linea
+Ottaviano,Sarno,EAV,,In uso,Linea
+Napoli,Nola,EAV,,In uso,Linea
+Nola,Baiano,EAV,,In uso,Linea
+Torre Annunziata,Sorrento,EAV,,In uso,Linea
+Pomigliano d'Arco,Acerra,EAV,,In uso,Linea
+Botteghelle,San Giorgio a Cremano,EAV,,In uso,Linea
+Cosenza,Catanzaro Lido,Ferrovie della Calabria,,In uso,Linea
+Cosenza,Camigliatello Silano,Ferrovie della Calabria,,Esercizio sospeso,Linea
+GioiaTauro,Cinquefrondi,Ferrovie della Calabria,,Esercizio sospeso,Linea
+GioiaTauro,Palmi,Ferrovie della Calabria,,Esercizio sospeso,Linea
+Macomer,Nuoro,ARST,,In uso,Linea
+Monserrato,Isili,ARST,,In uso,Linea
+Sassari,Alghero,ARST,,In uso,Linea
+Sassari,Sorso,ARST,,In uso,Linea
+Genova,Casella,AMT Genova,,In uso,Linea
+Principe,Granarolo,AMT Genova,,In uso,Linea
+Roma,Giardinetti,ATAC,,In uso,Linea
+del Renon,,SAD,,In uso,Linea
+Domodossola,Locarno,SSIF,,In uso,Linea
+Trento,Malé,Trentino Trasporti,,In uso,Linea
+Malé,Mezzana,Trentino Trasporti,,In uso,Linea
+Tranvia Trieste,Opicina,Trieste Trasporti,,In uso,Linea
+Roma,,ATAC,,In uso,Metropolitana
+Milano,,ATM,,In uso,Metropolitana
+Napoli,,ANM,,In uso,Metropolitana
+Napoli,Giugliano,EAV,,In uso,Metropolitana
+Giugliano,Aversa,EAV,,In uso,Linea
+Torino,,GTT,,In uso,Metropolitana
+Genova,,AMT Genova,,In uso,Metropolitana
+Bari,,Ferrovie del Nord Barese,,In uso,Metropolitana
+Catania,,Ferrovia Circumetnea,,In uso,Metropolitana
+Brescia,,Metro Brescia,,In uso,Metropolitana
+Cosenza,,,,In uso,Metropolitana
+Catanzaro ,,Ferrovie della Calabria,,In costruzione,Metropolitana
+Carrara,,,,In uso,Raccordo industriale
+Acerra,,,,In uso,Raccordo industriale
+Castellammare di Stabia,,,,In uso,Raccordo ferroviario
+Torre Annunziata,,,,In uso,Raccordo ferroviario
+Agrigento,Naro,,,In uso,Linea
+Naro,Licata,,,In uso,Linea
+Airasca,Saluzzo,,,In uso,Linea
+Albano,Nettuno tra Albano e Bivio Carroceto,,,In uso,Linea
+Alcantara,Randazzo,,,In uso,Linea
+Ancona,Ancona Marittima,,,In uso,Linea
+Avenza,Carrara,,,In uso,Linea
+BastiaMondovì,Mondovì,,,In uso,Linea
+BivioMirano,Bivio Carpenedo,,,In uso,Linea
+Bra,Ceva,,,In uso,Linea
+Bricherasio,Barge,,,In uso,Linea
+Brunico,CampoTures,,,In uso,Linea
+Busca,Dronero Valle Maira,,,In uso,Linea
+Cancello,Torre Annunziata,,,In uso,Linea
+Castelvetrano,Porto Empedocle,,,In uso,Linea
+Cava Carbonara,Cava Manara,,,In uso,Linea
+Cerignola Campagna,Cerignola Città,,,In uso,Linea
+Cervignano,Aquileia,,,In uso,Linea
+Aquileia,Pontile per Grado,,,In uso,Linea
+Chiusa,Plan della Val Gardena,,,In uso,Linea
+Civitavecchia,Orte tra Civitavecchia e Capranica,,,In uso,Linea
+Como,Varese tra Grandate,,,In uso,Linea
+Varese tra Grandate,Breccia e Bivio Quadronna,,,In uso,Linea
+Cuneo,Boves,,,In uso,Linea
+Boves,Borgo San Dalmazzo,,,In uso,Linea
+Desenzano,Desenzano Porto Maratona,,,In uso,Linea
+Dittaino,Leonforte,,,In uso,Linea
+Dittaino,PiazzaArmerina,,,In uso,Linea
+PiazzaArmerina,Caltagirone,,,In uso,Linea
+Ellera,Tavernelle,,,In uso,Linea
+Fano,Urbino ValleMetauro,,,In uso,Linea
+Gemona del Friuli,Casarsa tra Pinzano e Casarsa,,,In uso,Linea
+Lercara,Filaga,,,In uso,Linea
+Filaga,Magazzolo,,,In uso,Linea
+Lonigo,Lonigo Città,,,In uso,Linea
+Lucca,Pontedera,,,In uso,Linea
+Margherita di Savoia Ofantino,Margherita di Savoia,,,In uso,Linea
+Mezzocorona,Mezzolombardo,,,In uso,Linea
+Montebelluna,Susegana,,,In uso,Linea
+Moretta,Cavallermaggiore,,,In uso,Linea
+Motta Sant'Anastasia,Regalbuto,,,In uso,Linea
+Noto,Pachino del Vino,,,In uso,Linea
+Palazzolo,Paratico tra Paratico,,,In uso,Linea
+Paratico tra Paratico,Sarnico e il pontile sul lago d'Iseo,,,In uso,Linea
+Palermo,Corleone,,,In uso,Linea
+Corleone,San Carlo,,,In uso,Linea
+Palo,Ladispoli,,,In uso,Linea
+Palmanova,San Giorgio di Nogaro,,,In uso,Linea
+Pisa Centrale,Pisa Aeroporto,,,In uso,Linea
+Poggibonsi,Colle Vald'Elsa,,,In uso,Linea
+Rezzato,Vobarno,,,In uso,Linea
+Roma San Pietro,Vigna Clara seconda linea,,,In uso,Linea
+Rovereto,Arco,,,In uso,Linea
+Arco,Riva,,,In uso,Linea
+San Giovanni Suergiu,Iglesias,,,In uso,Linea
+Sangritana tratteSanVito,"Casteldi Sangro, Caldari",,,In uso,Linea
+"Casteldi Sangro, Caldari",Crocetta e Archi,,,In uso,Linea
+Crocetta e Archi,Atessa,,,In uso,Linea
+San Vito al Tagliamento,Motta di Livenza,,,In uso,Linea
+Santa Ninfa,Salemi,,,In uso,Linea
+Sparanise,Gaeta,,,In uso,Linea
+Spinazzola,Spinazzola Città,,,In uso,Linea
+Tarvisio,Lubiana tra Tarvisio e Jesenice,,,In uso,Linea
+Treviso,Ostiglia,,,In uso,Linea
+Trieste,Buie,,,In uso,Linea
+Buie,Parenzo Parenzana,,,In uso,Linea
+Trieste,Erpelle della Val Rosandra,,,In uso,Linea
+Trieste Campo Marzio Smistamento,Trieste Centrale Scalo linea delle Rive,,,In uso,Linea
+Urbino,"Fabriano tra Pergola e Urbino, senza traffico tra Pergola e Fabriano",,,In uso,Linea
+Velletri,Segni,,,In uso,Linea
+Velletri,Terracina tra Velletri e Priverno,,,In uso,Linea
+Terracina tra Velletri e Priverno,Fossanova,,,In uso,Linea
+Monorotaia di Torino,,,,In uso,Linea
+Adria,ArianoPolesine,,,In uso,Linea
+Agnone,Pescolanciano,,,In uso,Linea
+Arezzo,FossatodiVico AppenninoCentrale,,,In uso,Linea
+AtenaLucana,MarsicoNuovo,,,In uso,Linea
+Bagnolo in Piano,Carpi,,,In uso,Linea
+Barco,Montecchio,,,In uso,Linea
+Bari,Matera,,,In uso,Linea
+Matera,Montalbano Jonico tra Matera Sud e Montalbano Jonico,,,In uso,Linea
+Bergamo,Clusone della Valle Seriana,,,In uso,Linea
+Bergamo,Piazza Brembana della Valle Brembana,,,In uso,Linea
+Biella,Balma,,,In uso,Linea
+Biella,Cossato,,,In uso,Linea
+Cossato,Vallemosso,,,In uso,Linea
+Biella,Mongrando,,,In uso,Linea
+Bitonto,SantoSpirito,,,In uso,Linea
+Bribano,Agordo,,,In uso,Linea
+Bolzano,Caldaro,,,In uso,Linea
+Budrio,Massalombarda,,,In uso,Linea
+Calalzo,Dobbiaco delle Dolomiti o Dolomitenbahn,,,In uso,Linea
+Cana,Arcille,,,In uso,Linea
+Arcille,Grosseto,,,In uso,Linea
+Cana,Arcille,,,In uso,Linea
+Arcille,Rispescia,,,In uso,Linea
+Carnia,Tolmezzo,,,In uso,Linea
+Tolmezzo,VillaSantina,,,In uso,Linea
+CastelBolognese,RioloBagni,,,In uso,Linea
+Castelraimondo,Camerino,,,In uso,Linea
+Castellanza,Mendrisio di Valmorea,,,In uso,Linea
+Chieticittà,Chietistazione,,,In uso,Linea
+Chioggia,Porto di Chioggia,,,In uso,Linea
+Cividale,Caporetto,,,In uso,Linea
+Cividale,Tarcetta,,,In uso,Linea
+Cogne,Acque Fredde,,,In uso,Linea
+Cremona,Iseo tra Cremona e Rovato,,,In uso,Linea
+Crotone,Petilia Policastro,,,In uso,Linea
+Crotone,Timpa Grande,,,In uso,Linea
+Sopra elevata dell'Esposizione di Milano,,,,In uso,Linea
+Ferrara,Copparo,,,In uso,Linea
+Ferrara,Modena,,,In uso,Linea
+Frugarolo,Basaluzzo,,,In uso,Linea
+Gairo Taquisara,Jerzu,,,In uso,Linea
+decauville Gariglione,Differenze,,,In uso,Linea
+Genova Terralba,Acciaieria Falck delle Gavette,,,In uso,Linea
+Ghirla,PonteTresa,,,In uso,Linea
+Gioiosa Jonica,Mammola,,,In uso,Linea
+Gozzano,Alzo,,,In uso,Linea
+Grignasco,Coggiola,,,In uso,Linea
+Intra,Premeno,,,In uso,Linea
+Isili,Villacidro,,,In uso,Linea
+L'Aquila,Capitignano,,,In uso,Linea
+La Spezia Centrale,Arsenale dell'Arsenale,,,In uso,Linea
+La Thuile,Arpy,,,In uso,Linea
+Lagonegro,Castrovillari,,,In uso,Linea
+Castrovillari,SpezzanoAlbanese,,,In uso,Linea
+Lana di Sopra,Postal,,,In uso,Linea
+Macomer,Bosa,,,In uso,Linea
+Mandela,Subiaco,,,In uso,Linea
+Mantova,Peschiera,,,In uso,Linea
+Marmifera Privata di Carrara,,,,In uso,Linea
+Massa Marittima,Follonica,,,In uso,Linea
+Massa lombarda,Imola,,,In uso,Linea
+Imola,Fontanelice,,,In uso,Linea
+Menaggio,Porlezza,,,In uso,Linea
+Modena,Mirandola,,,In uso,Linea
+Modena,Vignola,,,In uso,Linea
+Monteponi,Portovesme,,,In uso,Linea
+Montepulciano,Fontago,,,In uso,Linea
+Monterufoli,,,,In uso,Linea
+Montevecchio Sciria,San Gavino Monreale,,,In uso,Linea
+Monti,Tempio,,,In uso,Linea
+Macomer,Nuoro,,,In uso,Linea
+Ora,Predazzo della Valdi Fiemme,,,In uso,Linea
+Orbetello,Porto Santo Stefano dell'Argentario,,,In uso,Linea
+Padova,Piazzola,,,In uso,Linea
+Piazzola,Carmignano,,,In uso,Linea
+Pescara,Penne,,,In uso,Linea
+Piacenza,Bettola,,,In uso,Linea
+Pisa,Tirrenia,,,In uso,Linea
+Tirrenia,Livorno,,,In uso,Linea
+PonteTresa,Luino,,,In uso,Linea
+PortoSanGiorgio,Amandola,,,In uso,Linea
+Portomaggiore,Bando,,,In uso,Linea
+Potenza,Pignola,,,In uso,Linea
+Pignola,Laurenzana,,,In uso,Linea
+Pracchia,San Marcello Pistoiese,,,In uso,Linea
+San Marcello Pistoiese,Mammiano Alto Pistoiese,,,In uso,Linea
+Precenicco,Gemona del Friuli,,,In uso,Linea
+Pugliano,Vesuvio,,,In uso,Linea
+Rocchette,Arsiero,,,In uso,Linea
+Rocchette,Asiago,,,In uso,Linea
+Roma,Fiuggi,,,In uso,Linea
+Fiuggi,Alatri,,,In uso,Linea
+Alatri,Frosinone,,,In uso,Linea
+ReggioEmilia,Boretto,,,In uso,Linea
+Rimini,Novafeltria,,,In uso,Linea
+Rimini,SanMarino,,,In uso,Linea
+Sacile,VittorioVeneto,,,In uso,Linea
+Sant'Ellero,Saltino,,,In uso,Linea
+Sassari,Alghero,,,In uso,Linea
+Schio,Rocchette,,,In uso,Linea
+mineraria Sikelia,,,,In uso,Linea
+Siliqua,San Giovanni Suergiu,,,In uso,Linea
+San Giovanni Suergiu,Calasetta,,,In uso,Linea
+Siracusa,Ragusa,,,In uso,Linea
+Ragusa,Vizzini,,,In uso,Linea
+Soverato,ChiaravalleCentrale,,,In uso,Linea
+Spezzano,Zoccalia,,,In uso,Linea
+Spoleto,Norcia,,,In uso,Linea
+Stresa,Mottarone,,,In uso,Linea
+Susa,Saint Michel de Maurienne del Moncenisio,,,In uso,Linea
+Thiene,Rocchette,,,In uso,Linea
+Tirso,Chilivani,,,In uso,Linea
+Tolmezzo,Paluzza,,,In uso,Linea
+Paluzza,Moscardo delBût,,,In uso,Linea
+Torrebelvicino,Schio,,,In uso,Linea
+Tortona,Castel nuovo Scrivia,,,In uso,Linea
+Varese,Luino della Valganna,,,In uso,Linea
+Verona,Caprino,,,In uso,Linea
+Caprino,Garda,,,In uso,Linea
+ViboValentia,Mileto,,,In uso,Linea
+VillaSantina,Comeglians,,,In uso,Linea
+Villamar,Ales,,,In uso,Linea
+Voghera,Varzi,,,In uso,Linea
+Asciano,Monte Antico dellaVald'Orcia,Stato,,In uso,Linea
+Civitavecchia,Orte tra Capranica e Orte,Stato,,In uso,Linea
+Cuneo,Mondovì,Stato,,In uso,Linea
+Palazzolo,Paratico,Stato,,In uso,Linea
+Pinerolo,TorrePellice,Stato,,In uso,Linea
+SantoStefanodiMagra,Sarzana,Stato,,In uso,Linea
+Sulmona,Isernia,Stato,,In uso,Linea
+GioiaTauro,Cinquefrondi,,,In uso,Linea
+Bertiolo,Palmanova,,,Incompiute o mai attivate,Linea
+Palmanova,Savogna,,,In uso,Linea
+BivioOrba,Felizzano,,,Incompiute o mai attivate,Linea
+Bronte,Cuccovia,,,Incompiute o mai attivate,Linea
+Canicattì,Caltagirone,,,Incompiute o mai attivate,Linea
+Cormons,Redipuglia,,,Incompiute o mai attivate,Linea
+Ferrandina,Matera,,,Incompiute o mai attivate,Linea
+Formigine,Pavullo,,,Incompiute o mai attivate,Linea
+Pordenone,Aviano,,,Incompiute o mai attivate,Linea
+Kaggera,Salemi,,,Incompiute o mai attivate,Linea
+Leonforte,Nicosia,,,Incompiute o mai attivate,Linea
+PalermoLolli,Camporeale,,,Incompiute o mai attivate,Linea
+Camporeale,Salaparuta,,,,Linea
+Rolo,Mirandola,,,Incompiute o mai attivate,Linea
+Roma Nomentana,Roma San Pietro Cintura Nord,,,Incompiute o mai attivate,Linea
+Santo Stefano di Camastra,Mistretta,,,Incompiute o mai attivate,Linea
+SantarcangelodiRomagna,Urbino Subappennina,,,Incompiute o mai attivate,Linea
+TeglioVeneto,Bertiolo,,,Incompiute o mai attivate,Linea
+Bertiolo,Udine Direttissima del Friuli Centrale,,,,Linea
+Torpignattara,Piazza Santa Croce Roma,,,Incompiute o mai attivate,Linea
+Piazza Santa Croce Roma,Fiuggi,,,,Linea
+Fiuggi,Alatri,,,,Linea
+Alatri,Frosinone,,,,Linea
+Udine,Castions di Strada,,,Incompiute o mai attivate,Linea
+Udine,Majano,,,Incompiute o mai attivate,Linea
+Vigna Clara,Roma Smistamento CinturaNord ,,,Incompiute o mai attivate,Linea

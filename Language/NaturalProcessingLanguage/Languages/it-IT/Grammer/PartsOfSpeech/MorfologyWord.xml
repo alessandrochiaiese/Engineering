@@ -1,0 +1,547 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<word>
+  <art>
+    <determ>
+      <gener>
+        <m>
+          <num>
+            <sing>lo</sing>
+            <sing>il</sing>
+            <pl>gli</pl>
+            <pl>i</pl>
+          </num>
+        </m>
+        <f>
+          <num>
+            <sing>la</sing>
+            <pl>le</pl>
+          </num>
+        </f>
+      </gener>
+      
+    </determ>
+    <indet>
+      <gener>
+        <m>
+          <num>
+            <sing>uno</sing>
+            <sing>un</sing>
+          </num>
+        </m>
+        <f>
+          <num>
+            <sing>una</sing>
+          </num>
+        </f>
+      </gener>
+      
+    </indet>
+    <!--partitivi-->
+  </art>
+  <s>
+    <comun>
+      <person></person>
+      <animale></animale>
+      <cosa></cosa>
+    </comun>
+    <proprio>
+      <person></person>
+      <animale></animale>
+      <citta></citta>
+    </proprio>
+    <gener>
+      <m></m>
+      <f></f>
+    </gener>
+    <num>
+      <sing></sing>
+      <pl></pl>
+    </num>
+  </s>
+  <agg>
+    <qualificativi>
+      <vc>forte</vc>
+      <vc>grande</vc>
+      <vc>bello</vc>
+      <vc>geloso</vc>
+      <vc>verde</vc>
+    </qualificativi>
+    <determ>
+      <poss>
+        <vc numb="1" pers="sing" gener="m" num="sing">mio</vc>
+        <vc numb="1" pers="sing" gener="f" num="sing">mia</vc>
+        <vc numb="1" pers="sing" gener="m" num="pl">miei</vc>
+        <vc numb="1" pers="sing" gener="f" num="pl">mie</vc>
+
+        <vc numb="2" pers="sing" gener="m" num="sing">tuo</vc>
+        <vc numb="2" pers="sing" gener="f" num="sing">tua</vc>
+        <vc numb="2" pers="sing" gener="m" num="pl">tuoi</vc>
+        <vc numb="2" pers="sing" gener="f" num="pl">tue</vc>
+        
+        <vc numb="3" pers="sing" gener="m" num="sing">suo</vc>
+        <vc numb="3" pers="sing" gener="f" num="sing">sua</vc>
+        <vc numb="3" pers="sing" gener="m" num="pl">suoi</vc>
+        <vc numb="3" pers="sing" gener="f" num="pl">sue</vc>
+
+        <vc numb="1" pers="pl" gener="m" num="sing">nostro</vc>
+        <vc numb="1" pers="pl" gener="f" num="sing">nostra</vc>
+        <vc numb="1" pers="pl" gener="m" num="pl">nostri</vc>
+        <vc numb="1" pers="pl" gener="f" num="pl">nostre</vc>
+
+        <vc numb="2" pers="pl" gener="m" num="sing">vostro</vc>
+        <vc numb="2" pers="pl" gener="f" num="sing">vostra</vc>
+        <vc numb="2" pers="pl" gener="m" num="pl">vostri</vc>
+        <vc numb="2" pers="pl" gener="f" num="pl">vostre</vc>
+
+        <vc numb="3">loro</vc>
+      </poss>
+      <num>
+        <card></card>
+        <ord></ord>
+      </num>
+      <dimostr>
+        questo, questa, questi, queste
+        quello, quella, quelli, quegli, quelle
+        codesto, codesta, codesti, codegli, codeste
+      </dimostr>
+      <indef>
+        alcuno, alcuna, alcuni, alcune, 
+        tutto, tutta, tutti, tutte, 
+        nessuno, nessuna, 
+        qualcuno,qualcuna
+      </indef>
+      <interr>quale? quanti?</interr>
+      <escl>quale! quanti!</escl>
+    </determ>
+  </agg>
+  <pron>
+    <pers>
+      <vc numb="1" pers="sing">io</vc>
+      <vc numb="2" pers="sing">tu</vc>
+      <vc numb="3" pers="sing">egli</vc>
+      <vc numb="3" pers="sing" gener="m">ello</vc>
+      <vc numb="3" pers="sing" gener="f">ella</vc>
+      <vc numb="1" pers="pl">noi</vc>
+      <vc numb="2" pers="pl">voi</vc>
+      <vc numb="3" pers="pl">essi</vc>
+    </pers>
+    <rel>
+      che, cui, 
+      il quale, la quale
+    </rel>
+    <impers></impers>
+    <qualificativi></qualificativi>
+    <determ></determ>
+  </pron>
+  <avv>
+    <lessical>
+      <simple>
+        <temp>
+          <vc>ancora</vc>
+          <vc>dopo</vc>
+          <vc>ieri</vc>
+          <vc>oggi</vc>
+          <vc>domani</vc>
+          <vc>immediatamente</vc>
+        </temp>
+        <quant>
+          <vc>troppo</vc>
+          <vc>poco</vc>
+          <vc>assai</vc>
+          <vc>più</vc>
+          <vc>meno</vc>
+          <vc>scarsamente</vc>
+        </quant>
+        <luogo>
+          <vc>su</vc>
+          <vc>giù</vc>
+          <vc>sopra</vc>
+          <vc>sotto</vc>
+          <vc>davanti</vc>
+          <vc>indietro</vc>
+          <vc>destra</vc>
+          <vc>sinistra</vc>
+          <vc>giù</vc>
+          <vc>lì</vc>
+        </luogo>
+        <modo>
+          <vc>sì</vc>
+          <vc>no</vc>
+          <vc>forse</vc>
+          <vc>veramente</vc>
+          <vc>davvero</vc>
+          <vc>probabilmente</vc>
+        </modo>
+        <giudizio>
+          <afferm>
+          </afferm>
+          <neg></neg>
+          <dubbio></dubbio>
+        </giudizio>
+        <interr>
+          <vc>come?</vc>
+          <vc>dove?</vc>
+          <vc>quando?</vc>
+          <vc>quanto?</vc>
+          <vc>perchè?</vc>
+        </interr>
+        <presentativi></presentativi>
+      </simple>
+      <compost>
+        
+      </compost>
+      <deriv>
+        
+      </deriv>
+      <predicate></predicate>
+      <frase>
+        <connettivi></connettivi>
+        <frasali></frasali>
+      </frase>
+    </lessical>
+  </avv>
+  <v href="ConjugationVerb.xml">
+    <comp></comp>
+    <condiz></condiz>
+    <congtv></congtv>
+    <fut></fut>
+    <gerund></gerund>
+    <imperat></imperat>
+    <imperf></imperf>
+    <indic></indic>
+    <inf></inf>
+    <part></part>
+    <pass></pass>
+    <rem></rem>
+    <rifl></rifl>
+    <tr></tr>
+    <intr></intr>
+    <pres></pres>
+    <sing></sing>
+    <pl></pl>
+    <pers></pers>
+  </v>
+  <cong>
+  <coordinanti>
+    <copulative_pos>
+      <vc>e</vc>
+      <vc>anche</vc>
+      <vc>pure</vc>
+      <vc>inoltre</vc>
+      <vc>ancora</vc>
+      <vc>perfino</vc>
+      <vc>altresì</vc>
+    </copulative_pos>
+    <copulative_neg>
+      <vc>nè</vc>
+      <vc>neanche</vc>
+      <vc>neppure</vc>
+      <vc>nemmeno</vc>
+    </copulative_neg>
+    <disgiuntive>
+      <vc>o</vc>
+      <vc>oppure</vc>
+      <vc>altrimenti</vc>
+      <vc>ovvero</vc>
+      <vc>ossia</vc>
+    </disgiuntive>
+    <avversative>
+      <vc>invece</vc>
+      <vc>mentre</vc>
+      <vc>se non che</vc>
+      <vc>al contrario</vc>
+      <vc>per altro</vc>
+      <vc>ma tuttavia</vc>
+      <vc>però</vc>
+      <vc>pure</vc>
+      <vc>eppure</vc>
+      <vc>anzì</vc>
+      <vc>sì</vc>
+      <vc>nonostante</vc>
+      <vc>nondimeno</vc>
+      <vc>bensì</vc>
+      <vc>piuttosto</vc>
+      <vc>ciò nonostante</vc>
+    </avversative>
+    <conclusive>
+      <vc>dunque</vc>
+      <vc>perciò</vc>
+      <vc>quindi</vc>
+      <vc>pertanto</vc>
+      <vc>allora</vc>
+      <vc>per cui</vc>
+      <vc>cosicchè</vc>
+      <vc>inoltre</vc>
+      <vc>eppure</vc>
+      <vc>insomma</vc>
+      <vc>così</vc>
+    </conclusive>
+    <dichiarative>
+      <vc>infatti</vc>
+      <vc>difatti</vc>
+      <vc>invero</vc>
+      <vc>cioè</vc>
+      <vc>ossia</vc>
+      <vc>ovvero</vc>
+      <vc>vale a dire</vc>
+      <vc>in effetti</vc>
+      <vc>in realtà</vc>
+    </dichiarative>
+    <correlative>
+      <iterarti>
+        <vc>e...e</vc>
+        <vc>o...o</vc>
+        <vc>nè...nè</vc>
+        <vc>sia...sia</vc>
+        <vc>sia che...sia che</vc>
+      </iterarti>
+      <variabili>
+        <vc>tanto...quanto</vc>
+        <vc>tale...quale</vc>
+        <vc>così...come</vc>
+        <vc>come...così</vc>
+      </variabili>
+    </correlative>
+  </coordinanti>
+  <subordinata>
+    <casuali>
+      <vc>siccome</vc>
+      <vc>poichè</vc>
+      <vc>perchè</vc>
+      <vc>in quanto che</vc>
+      <vc>giacchè</vc>
+      <vc>dacchè</vc>
+      <vc>dal momento che</vc>
+      <vc>per via che</vc>
+      <vc>visto che</vc>
+      <vc>dato che</vc>
+      <vc>come</vc>
+    </casuali>
+    <finali>
+      <vc>affinchè</vc>
+      <vc>perchè</vc>
+      <vc>acciocchè</vc>
+    </finali>
+    <consecutive>
+      <vc>cosicchè</vc>
+      <vc>tanto che</vc>
+      <vc>in modo che</vc>
+      <vc>così...che</vc>
+      <vc>tanto...che</vc>
+    </consecutive>
+    <temporali>
+      <vc>quando</vc>
+      <vc>finchè</vc>
+      <vc>fin quando</vc>
+      <vc>fintantoche</vc>
+      <vc>da che</vc>
+      <vc>da quando</vc>
+      <vc>dopo che</vc>
+      <vc>prima che</vc>
+      <vc>intanto che</vc>
+      <vc>(non) appena</vc>
+      <vc>ogni qual volta</vc>
+      <vc>ogni volta che</vc>
+      <vc>ora che</vc>
+      <vc>mentre</vc>
+    </temporali>
+    <concessive>
+      <vc>anche se</vc>
+      <vc>anche quando</vc>
+      <vc>qualora</vc>
+      <vc>nonostante</vc>
+      <vc>benchè</vc>
+      <vc>sebbene</vc>
+      <vc>quantunque</vc>
+    </concessive>
+    <dichiarative>
+      <vc>che</vc>
+      <vc>come</vc>
+    </dichiarative>
+    <condizionali>
+      <vc>se</vc>
+      <vc>qualora</vc>
+      <vc>purchè</vc>
+      <vc>a condizione che</vc>
+      <vc>a patto che</vc>
+      <vc>laddove</vc>
+    </condizionali>
+    <modali>
+      <vc>come</vc>
+      <vc>come se</vc>
+      <vc>nel modo che</vc>
+    </modali>
+    <avversative>
+      <vc>mentre</vc>
+      <vc>quando</vc>
+    </avversative>
+    <eccettuative>
+      <vc>tranne che</vc>
+      <vc>furchè</vc>
+      <vc>eccetto che</vc>
+      <vc>salvo che</vc>
+      <vc>a meno che</vc>
+      <vc>senza che</vc>
+      <vc>per quello che</vc>
+    </eccettuative>
+    <interr_dirett>
+      <vc>se</vc>
+      <vc>come</vc>
+      <vc>quanto</vc>
+      <vc>quando</vc>
+      <vc>perchè</vc>
+    </interr_dirett>
+    <comparative>
+      <vc>come</vc>
+      <vc>così...come</vc>
+      <vc>più/meno...di come</vc>
+      <vc>più/meno...di quanto</vc>
+      <vc>più/meno/meglio/peggio...di quello (che)</vc>
+      <vc>piuttosto che</vc>
+    </comparative>
+    <relative>
+      <vc>il quale</vc>
+      <vc>la quale</vc>
+      <vc>i quali</vc>
+      <vc>le quali</vc>
+      <vc>cui</vc>
+      <vc>che</vc>
+      <vc>chi</vc>
+    </relative>
+  </subordinata>
+</cong>
+  <prep>
+    <sempl>
+      <vc>di</vc>
+      <vc>a</vc>
+      <vc>da</vc>
+      <vc>in</vc>
+      <vc>con</vc>
+      <vc>su</vc>
+      <vc>per</vc>
+      <vc>tra</vc>
+      <vc>fra</vc>
+    </sempl>
+    <comp>
+      <vc>di
+      <art>
+        <determ>
+          <gener>
+            <m>
+              <num>
+                <sing>
+                  lo
+                  <vc>dello</vc>
+                </sing>
+                <sing>
+                  il
+                  <vc>del</vc>
+                </sing>
+                <pl>
+                  gli
+                  <vc>degli</vc>
+                </pl>
+                <pl>
+                  i
+                  <vc>dei</vc>
+                </pl>
+              </num>
+            </m>
+          </gener>
+        </determ>
+      </art>
+    </vc>
+      <vc>
+        a
+        <art>
+          <determ>
+            <gener>
+              <m>
+                <num>
+                  <sing>
+                    lo
+                    <vc>allo</vc>
+                  </sing>
+                  <sing>
+                    il
+                    <vc>al</vc>
+                  </sing>
+                  <pl>
+                    gli
+                    <vc>agli</vc>
+                  </pl>
+                  <pl>
+                    i
+                    <vc>ai</vc>
+                  </pl>
+                </num>
+              </m>
+            </gener>
+          </determ>
+        </art>
+      </vc>
+      <vc>
+        da
+        <art>
+          <determ>
+            <gener>
+              <m>
+                <num>
+                  <sing>
+                    lo
+                    <vc>dallo</vc>
+                  </sing>
+                  <sing>
+                    il
+                    <vc>dal</vc>
+                  </sing>
+                  <pl>
+                    gli
+                    <vc>dagli</vc>
+                  </pl>
+                  <pl>
+                    i
+                    <vc>dai</vc>
+                  </pl>
+                </num>
+              </m>
+            </gener>
+          </determ>
+        </art>
+      </vc>
+      <vc>
+        in
+        <art>
+          <determ>
+            <gener>
+              <m>
+                <num>
+                  <sing>lo
+                  <vc>nello</vc>
+                </sing>
+                  <sing>il
+                  <vc>nel</vc>
+                </sing>
+                  <pl>
+                    gli
+                    <vc>negli</vc>
+                  </pl>
+                  <pl>
+                    i
+                    <vc>nei</vc>
+                  </pl>
+                </num>
+              </m>
+            </gener>
+          </determ>
+        </art>
+      </vc>
+    </comp>
+  </prep>
+  <inter>
+    <proprie></proprie>
+    <improprie></improprie>
+    <loc></loc>
+    <onomat></onomat>
+  </inter>
+</word>

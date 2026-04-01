@@ -1,0 +1,13 @@
+﻿SELECT CodImp 
+FROM Imp
+WHERE Sede IN 
+(
+SELECT Sede
+FROM Sedi
+WHERE Città NOT IN
+(
+SELECT Citta
+FROM Prog
+WHERE CodProg=’P02’
+)
+);

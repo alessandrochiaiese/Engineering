@@ -1,0 +1,844 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CC024B8C-0E1A-4D6D-893A-AB5228EE3C62}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DatabaseManagementSystem</RootNamespace>
+    <AssemblyName>DatabaseManagementSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BulkCopyUtility.cs" />
+    <Compile Include="Projects\Covid\Covid.cs" />
+    <Compile Include="Projects\Casa Editrice\casa_editrice.cs" />
+    <Compile Include="Projects\Societa Consulenza\societa_consulenza.cs" />
+    <Compile Include="Projects\Villaggio Turistico\villaggio_turistico.cs" />
+    <Compile Include="Database.cs" />
+    <Compile Include="DataReader\Configuration\ColumnDefinition.cs" />
+    <Compile Include="DataReader\Configuration\CsvDataReaderConfiguration.cs" />
+    <Compile Include="DataReader\Configuration\ParamKeys.cs" />
+    <Compile Include="DataReader\Configuration\ValueSource.cs" />
+    <Compile Include="DataReader\Csv\Csv2Class.cs" />
+    <Compile Include="DataReader\Csv\CsvDataReader.cs" />
+    <Compile Include="DataReader\Csv\CsvDataReaderExtraColumns.cs" />
+    <Compile Include="DataReader\DataReaderFactory.cs" />
+    <Compile Include="DataReader\Decorators\DataReaderColumnMapping.cs" />
+    <Compile Include="DataReader\Decorators\DataReaderDecoratorBase.cs" />
+    <Compile Include="DataReader\Decorators\DataReaderExtraColumns.cs" />
+    <Compile Include="DataReader\Decorators\DataReaderValueTransformation.cs" />
+    <Compile Include="EntityRelationship.cs" />
+    <Compile Include="MethodInvoker.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SQL\DCL\Rule.cs" />
+    <Compile Include="SQL\DCL\StoredFunction.cs" />
+    <Compile Include="SQL\DCL\StoredProcedure.cs" />
+    <Compile Include="SQL\DCL\Trigger.cs" />
+    <Compile Include="SQL\DDL\Create.cs" />
+    <Compile Include="SQL\DDL\Delete.cs" />
+    <Compile Include="SQL\DDL\Truncate.cs" />
+    <Compile Include="SQL\DDL\Update.cs" />
+    <Compile Include="SQL\DML\Insert.cs" />
+    <Compile Include="SQL\DQL\Select.cs" />
+    <Compile Include="SQL\MenageMySql.cs" />
+    <Compile Include="SQL\SQL.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Projects\Aereoporto\aereoporto.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Aereoporto\aereoporto_log.ldf">
+      <DependentUpon>aereoporto.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Aereoporto\dbo.Compagnia.sql" />
+    <Content Include="Projects\Aereoporto\dbo.Passeggero.sql" />
+    <Content Include="Projects\Aereoporto\dbo.Volo_Ingresso.sql" />
+    <Content Include="Projects\Aereoporto\dbo.Volo_Uscita.sql" />
+    <Content Include="Projects\Albergo\albergo.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Albergo\albergo_log.ldf">
+      <DependentUpon>albergo.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Albergo\dbo.Camere.sql" />
+    <Content Include="Projects\Albergo\dbo.Clienti.sql" />
+    <Content Include="Projects\Albergo\dbo.Prenotazioni.sql" />
+    <Content Include="Projects\Campionato Calcio\campionato_calcio.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Campionato Calcio\campionato_calcio_log.ldf">
+      <DependentUpon>campionato_calcio.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Campionato Calcio\dbo.giocatori.sql" />
+    <Content Include="Projects\Campionato Calcio\dbo.role.sql" />
+    <Content Include="Projects\Campionato Calcio\dbo.squadre.sql" />
+    <Content Include="Projects\Carriera Studente\carriera_studente.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Carriera Studente\carriera_studente_log.ldf">
+      <DependentUpon>carriera_studente.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Carriera Studente\dbo.carriera.sql" />
+    <Content Include="Projects\Carriera Studente\dbo.corsi.sql" />
+    <Content Include="Projects\Carriera Studente\dbo.esame.sql" />
+    <Content Include="Projects\Carriera Studente\dbo.sostiene.sql" />
+    <Content Include="Projects\Carriera Studente\dbo.studente.sql" />
+    <Content Include="Projects\Carriera Studente\Query1.1.sql" />
+    <Content Include="Projects\Carriera Studente\Query1.2.sql" />
+    <Content Include="Projects\Carriera Studente\Query2.sql" />
+    <Content Include="Projects\Carriera Studente\Query3.1.sql" />
+    <Content Include="Projects\Carriera Studente\Query3.2.sql" />
+    <Content Include="Projects\Carriera Studente\Query4.1.sql" />
+    <Content Include="Projects\Carriera Studente\Query4.2.sql" />
+    <Content Include="Projects\Carriera Studente\Query5.sql" />
+    <Content Include="Projects\Carriera Studente\Query6.sql" />
+    <Content Include="Projects\Casa Editrice\casa_editrice.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Casa Editrice\casa_editrice_log.ldf">
+      <DependentUpon>casa_editrice.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Casa Editrice\dbo.afferenza.sql" />
+    <Content Include="Projects\Casa Editrice\dbo.autori.sql" />
+    <Content Include="Projects\Casa Editrice\dbo.generi.sql" />
+    <Content Include="Projects\Casa Editrice\dbo.indirizzi.sql" />
+    <Content Include="Projects\Casa Editrice\dbo.libri.sql" />
+    <Content Include="Projects\Casa Editrice\dbo.scrittura.sql" />
+    <Content Include="Projects\Cinema\query.sql" />
+    <Content Include="Projects\Circolo Tennis\circolo_tennis.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Circolo Tennis\circolo_tennis_log.ldf">
+      <DependentUpon>circolo_tennis.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Extra\Extra.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Extra\Extra_log.ldf">
+      <DependentUpon>Extra.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Extra\QueriesExercise.sql" />
+    <Content Include="Projects\Gestione acquisti\GestisciAcquisti.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Gestione acquisti\GestisciAcquisti_log.ldf">
+      <DependentUpon>GestisciAcquisti.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Gestione acquisti\query.sql" />
+    <Content Include="Projects\Ospedale\ospedale.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Ospedale\ospedale_log.ldf">
+      <DependentUpon>ospedale.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Ristorante\ristorante.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Ristorante\ristorante_log.ldf">
+      <DependentUpon>ristorante.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Social Network\social_network.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Social Network\social_network_log.ldf">
+      <DependentUpon>social_network.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Societa Consulenza\societa_consulenza.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Societa Consulenza\societa_consulenza_log.ldf">
+      <DependentUpon>societa_consulenza.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\TOTOMIKY\Covid19.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\TOTOMIKY\Covid19_log.ldf">
+      <DependentUpon>Covid19.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\TOTOMIKY\dati_contratti_dpc_forniture.sql" />
+    <Content Include="Projects\TOTOMIKY\dati_pagamenti_contratti_dpc_forniture.sql" />
+    <Content Include="Projects\TOTOMIKY\ita_metriche_dashboard_desktop.sql" />
+    <Content Include="Projects\TOTOMIKY\ita_metriche_dashboard_mobile.sql" />
+    <Content Include="Projects\TOTOMIKY\ita_province.sql" />
+    <Content Include="Projects\TOTOMIKY\ita_regioni.sql" />
+    <Content Include="Projects\TOTOMIKY\Queries.sql" />
+    <Content Include="Projects\TOTOMIKY\select_tabella_unificata_v.5.sql" />
+    <Content Include="Projects\TOTOMIKY\select_tabella_unificata_v.5.txt" />
+    <Content Include="Projects\TOTOMIKY\_bollettino_nazionale.sql" />
+    <Content Include="Projects\TOTOMIKY\_bollettino_regionali.sql" />
+    <Content Include="Projects\TOTOMIKY\_data_massimi_decessi.sql" />
+    <Content Include="Projects\TOTOMIKY\_data_massimi_dismessi.sql" />
+    <Content Include="Projects\TOTOMIKY\_data_massimi_nuovi_positivi.sql" />
+    <Content Include="Projects\TOTOMIKY\_data_massimi_tamponi.sql" />
+    <Content Include="Projects\TOTOMIKY\_fornitori.sql" />
+    <Content Include="Projects\Ufficio\Query1.sql" />
+    <Content Include="Projects\Ufficio\Query2.sql" />
+    <Content Include="Projects\Ufficio\Query3.sql" />
+    <Content Include="Projects\Ufficio\Query4.sql" />
+    <Content Include="Projects\Ufficio\Query5.1.sql" />
+    <Content Include="Projects\Ufficio\Query5.2.sql" />
+    <Content Include="Projects\Ufficio\Query6.1.sql" />
+    <Content Include="Projects\Ufficio\Query6.2.sql" />
+    <Content Include="Projects\Ufficio\Query7.sql" />
+    <Content Include="Projects\Ufficio\ufficio.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Ufficio\ufficio_log.ldf">
+      <DependentUpon>ufficio.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Villaggio Turistico\dbo.allocazione.sql" />
+    <Content Include="Projects\Villaggio Turistico\dbo.appartamenti.sql" />
+    <Content Include="Projects\Villaggio Turistico\dbo.clienti.sql" />
+    <Content Include="Projects\Villaggio Turistico\Query1.sql" />
+    <Content Include="Projects\Villaggio Turistico\Query2.sql" />
+    <Content Include="Projects\Villaggio Turistico\villaggio_turistico.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Villaggio Turistico\villaggio_turistico_avanzato.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Villaggio Turistico\villaggio_turistico_avanzato_log.ldf">
+      <DependentUpon>villaggio_turistico_avanzato.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Villaggio Turistico\villaggio_turistico_log.ldf">
+      <DependentUpon>villaggio_turistico.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Projects\Covid\metadata.sql" />
+    <Content Include="Projects\Covid\queries.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\ConvertGeography.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataModelling\buff_all_csv_table_name.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataModelling\buff_all_table_name.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataModelling\exec.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataModelling\exec_pretraining.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataModelling\exec_training.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Aree\dati_demografici_provincia_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Aree\dati_demografici_provincia_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Aree\dati_demografici_regione_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Aree\dati_demografici_regione_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Aree\elenco_comuni_italiani_2.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Aree\elenco_comuni_italiani_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Aree\elenco_comuni_italiani_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Aree\nr_banche_scuole_regione_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Aree\nr_banche_scuole_regione_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento nazionale\andamento_nazionale.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento nazionale\andamento_nazionale_altertable.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento nazionale\andamento_nazionale_createtable.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento nazionale\andamento_nazionale_insertinto.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento province\andamento.province.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento province\andamento.province_altertable.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento province\andamento.province_createtable.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento province\andamento.province_insertinto.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento regioni\regioni.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento regioni\regioni_altertable.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento regioni\regioni_createtable.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento regioni\regioni_insertinto.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\metadata\covid-19-aree -comuni.xml" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\metadata\covid-19-aree.xml" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\metadata\covid-19-ita-andamento-nazionale.xml" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\metadata\covid-19-ita-ContrattiDPCPagamenti.xml" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\metadata\covid-19-monitoraggio.xml" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\aereoporti_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\aereoporti_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\autostrade_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\autostrade_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\ferrovie_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\ferrovie_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\opere_infrastrutture_portuali_2018_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\opere_infrastrutture_portuali_2018_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\porti_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\porti_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\raccordi_autostradali_1_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\raccordi_autostradali_1_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\raccordi_autostradali_2_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\raccordi_autostradali_2_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\tangenziale_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\tangenziale_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\traffico_aereo_2017_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\traffico_aereo_2017_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\traffico_aereo_2018_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\traffico_aereo_2018_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\trafori_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\trafori_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\tratte_autostradali_in_concessione_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\tratte_autostradali_in_concessione_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\FTSE_Italy_Small_Cap_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\FTSE_Italy_Small_Cap_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\FTSE_MIB_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\FTSE_MIB_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\Italy_40_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\Italy_40_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\macroeconomia_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\macroeconomia_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Ospedali\medici_piemontesi_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Ospedali\medici_piemontesi_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Ospedali\opedali_italiani_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Ospedali\opedali_italiani_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Ristori\ristorante_create.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\DataSource\Ristori\ristorante_insert.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\find.superkey.transact.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\JessicaFabozzi.sql" />
+    <Content Include="Projects\Covid\queries\Case\Project\SQLExample.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aereoporti.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aree.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aree_attivita.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aree_bollettini.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aree_comuni.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aree_direttrici.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aree_indiciborsa.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aree_macroeconomici.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aree_nazioni.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aree_province.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.aree_regioni.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.attivita.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.attivita_ospedali.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.attivita_ospedali_medici.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.attivita_ristoranti.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.autostrade.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.bollettini.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.comuni.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.data.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.direttrici.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.direttrici_aereoporti.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.direttrici_autostrade.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.direttrici_ferrovia.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.direttrici_porti.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.direttrici_raccordiautostradali.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.direttrici_tangenziali.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.direttrici_trafori.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.email.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.ferrovie.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.indiciborsa.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.indirizzi.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.macroeconomici.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.master.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.medici.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.nazioni.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.ospedali.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.porti.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.province.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.raccordiautostradli.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.recapiti_email.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.recapiti_telefoni.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.regioni.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.ristoranti.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.tangenziali.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.telefoni.sql" />
+    <Content Include="Projects\Covid\queries\DataModel\dbo.trafori.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\aereoporti.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\andamento_nazionale.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\andamento_province.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\andamento_regioni.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\autostrade.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\comuni_giornaliero_decessi.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\contratti_forniture.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\dati_demografici_provincia.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\dati_demografici_regione.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\elenco_comuni_italiani.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\ferrovie.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\FTSE_Italy_Small_Cap.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\FTSE_MIB.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Italy_40.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\macroeconomia.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\medici_piemontesi.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\nr_banche_scuole_regione.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\opere_infrastrutture_portuali.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\ospedali.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\ospedali_italiani.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\pagamenti_contratti_forniture.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\porti.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\raccordi_autostradali_1.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\raccordi_autostradali_2.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\ristoranti.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\aereoporti_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\andamento_nazionale_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\andamento_province_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\andamento_regioni_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\autostrade_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\dati_demografici_provincia_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\dati_demografici_regione_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\ferrovie_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\FTSE_Italy_Small_Cap_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\FTSE_MIB_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\Italy_40_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\macroeconomia_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\nr_banche_scuole_regione_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\opere_infrastrutture_portuali_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\ospedali_italiani_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\porti_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\raccordi_autostradali_1_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\raccordi_autostradali_2_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\ristoranti_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\tangenziali_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\traffico_aereo_2017_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\traffico_aereo_2018_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\trafori_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\tratte_autostradali_in_concessione_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\_elenco_comuni_italiani_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\Sql_Insert\_medici_piemontesi_insert.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\tangenziali.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\traffico_aereo_2017.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\traffico_aereo_2018.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\trafori.sql" />
+    <Content Include="Projects\Covid\queries\DataSource\tratte_autostradali_in_concessione.sql" />
+    <Content Include="Projects\Covid\queries\Functions\BollettinoFromData.sql" />
+    <Content Include="Projects\Covid\queries\Functions\BollettinoFromRipartion.sql" />
+    <Content Include="Projects\Covid\queries\Functions\BulkInsertCsv.sql" />
+    <Content Include="Projects\Covid\queries\Functions\DeadByRegion.sql" />
+    <Content Include="Projects\Covid\queries\Functions\DeadByRegionInData.sql" />
+    <Content Include="Projects\Covid\queries\Functions\FindArticleByForniture.sql" />
+    <Content Include="Projects\Covid\queries\Functions\GetBedByRegion.sql" />
+    <Content Include="Projects\Covid\queries\Functions\GetColumnsName.sql" />
+    <Content Include="Projects\Covid\queries\Functions\GetNationalTrend - Copia.sql" />
+    <Content Include="Projects\Covid\queries\Functions\GetNationalTrend.sql" />
+    <Content Include="Projects\Covid\queries\Functions\GetNewPositive.sql" />
+    <Content Include="Projects\Covid\queries\Functions\GetNewPositive2.sql" />
+    <Content Include="Projects\Covid\queries\Functions\GetPercentualDeadWithWithoutCovid.sql" />
+    <Content Include="Projects\Covid\queries\Functions\GetSchemaInfo.sql" />
+    <Content Include="Projects\Covid\queries\Functions\GetTablesName.sql" />
+    <Content Include="Projects\Covid\queries\Functions\PopulationAllTablesCreated.sql" />
+    <Content Include="Projects\Covid\queries\Functions\PopulationAllTablesCreatedWithExec.sql" />
+    <Content Include="Projects\Covid\queries\Models\UdpateMaster.v1.sql" />
+    <Content Include="Projects\Covid\queries\Models\UdpateMaster.v2.sql" />
+    <Content Include="Projects\Covid\queries\Models\UpdateImplementedModel.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetAllBadIntoHospitalByRegion.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetAllDeadByRegion.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetAllDeadByRegionWithWithout.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetAllSupplier.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetAllSupplierArticles.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetBollettinoGeographicRipartition.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetBollettinoNational.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetDataByMoreInfected.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetMaxRevenueSupplier.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetNewPositivesIn.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetRegionWithMoreNewPositiveByDensityPop.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetRegionWithMoreNewPositives.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetSupplierThatSellMoreArticleIn.sql" />
+    <Content Include="Projects\Covid\queries\Query\GetSupplierThatSellMoreArticlesIn.sql" />
+    <Content Include="Projects\Covid\README.txt" />
+    <Content Include="HTML\dbo.Attribute.data.sql" />
+    <Content Include="HTML\dbo.Attribute.sql" />
+    <Content Include="HTML\dbo.Combinations.data.sql" />
+    <Content Include="HTML\dbo.Combinations.sql" />
+    <Content Include="HTML\dbo.Tag.data.sql" />
+    <Content Include="HTML\dbo.Tag.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Projects\TOTOMIKY\tabellaunificata.xlsx" />
+    <None Include="Projects\Covid\queries\Case\Project\DataModelling\Modello logico master.docx" />
+    <None Include="Projects\Covid\queries\Case\Project\DataModelling\_Modello logico progetto_dopo.docx" />
+    <None Include="Projects\Covid\queries\Case\Project\DataModelling\_Modello logico progetto_prima.docx" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Aree\DatiDemografiiciProvince.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Aree\DatiDemografiiciRegioni.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Aree\Elenco-comuni-italiani.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Aree\NrBancheScuoleRegioni_.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento nazionale\dpc-covid19-ita-andamento-nazionale.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento province\dpc-covid19-ita-andamento-province.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\andamento regioni\dpc-covid19-ita-andamento-regioni.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\aree\geojson\dpc-covid-19-ita-aree-comuni.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\aree\geojson\dpc-covid-19-ita-aree.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\aree\shp\dpc-covid-19-ita-aree-comuni.dbf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\aree\shp\dpc-covid-19-ita-aree-comuni.prj" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\aree\shp\dpc-covid-19-ita-aree-comuni.shp" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\aree\shp\dpc-covid-19-ita-aree-comuni.shx" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\aree\shp\dpc-covid-19-ita-aree.dbf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\aree\shp\dpc-covid-19-ita-aree.prj" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\aree\shp\dpc-covid-19-ita-aree.shp" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\aree\shp\dpc-covid-19-ita-aree.shx" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\dati-json\dpc-covid19-dati-contratti-dpc-forniture.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\dati-json\dpc-covid19-dati-pagamenti-contratti-dpc-forniture.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\dpc-covid19-dati-contratti-dpc-forniture.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\dpc-covid19-dati-pagamenti-contratti-dpc-forniture.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0009486.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0009487.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0009489.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0009726.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0010026.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0010027.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0010316.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0010418.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0010620.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0010621.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0010956.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0010980.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0010981.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0011290.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0011718.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0011719.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0011769.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0011770.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0011772.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0012120.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0012127.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0012843.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0012924.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0012927.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0013311.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0013525.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0013541.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0013562.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0013734.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0013739.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0013846.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0013880.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0013942.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0014044.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0014304.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0014399.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0014549.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0014561.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0014743.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0014751.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0014758.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015042.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015043.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015047.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015197.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015204.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015207.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015636.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015655.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015683.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015684.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0015685.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-contratti-dpc-forniture\file-atti-negoziali\dpc-contratto-covid19-0016065.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-json\dpc-covid19-ita-andamento-nazionale-latest.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-json\dpc-covid19-ita-andamento-nazionale.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-json\dpc-covid19-ita-note-en.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-json\dpc-covid19-ita-note-it.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-json\dpc-covid19-ita-province-latest.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-json\dpc-covid19-ita-province.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-json\dpc-covid19-ita-regioni-latest.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\dati-json\dpc-covid19-ita-regioni.json" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\note\dpc-covid19-ita-note-en.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\note\dpc-covid19-ita-note-it.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200303.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200304.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200305.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200306.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200307.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200308.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200309.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200310.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200311.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200312.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200313.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200314.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200315.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200316.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200317.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200318.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200319.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200320.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200321.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200322.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200323.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200324.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200325.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200326.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200327.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200328.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200329.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200330.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200331.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200401.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200402.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200403.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200404.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200405.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200406.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200407.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200408.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200409.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200410.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200411.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200412.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200413.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200414.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200415.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200416.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200417.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200418.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200419.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200420.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200421.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200422.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200423.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200424.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200425.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200426.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200427.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200428.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200429.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200430.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200501.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200502.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200503.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200504.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200505.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200506.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200507.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200508.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\dpc-covid19-ita-scheda-province-20200509.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\province\ripartizione per provincia 10 maggio 2020.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200302.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200303.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200304.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200305.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200306.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200307.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200308.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200309.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200310.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200311.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200312.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200313.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200314.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200315.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200316.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200317.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200318.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200319.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200320.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200321.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200322.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200323.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200324.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200325.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200326.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200327.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200328.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200329.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200330.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200331.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200401.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200402.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200403.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200404.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200405.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200406.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200407.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200408.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200409.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200410.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200411.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200412.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200413.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200414.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200415.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200416.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200417.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200418.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200419.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200420.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200421.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200422.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200423.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200424.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200425.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200426.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200427.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200428.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200429.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200430.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200501.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200502.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200503.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200504.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200505.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200506.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200507.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200508.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200509.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Covid-19\schede-riepilogative\regioni\dpc-covid19-ita-scheda-regioni-20200510.pdf" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\aereoporti-wiki.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\autostrade-wiki.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\ferrovie.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\opere-ed-infrastrutture-portuali-per-porto-2017.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\opere-ed-infrastrutture-portuali-per-porto-2018.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\porto-dati-2014.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\raccordi autostradali-ra-wiki.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\raccordi autostradali-wiki.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\tangenziali-wiki.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\traffico-aereo-2017.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\traffico-aereo-2018.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\trafori-wiki.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Direttrici\tratteautostradali-inconcesione.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\FTSE Italia All Share Historical Data.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\FTSE Italia Mid Cap Historical Data.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\FTSE Italia Small Cap Historical Data.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\FTSE MIB Historical Data.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\FTSE MIB TR EUR Historical Data.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\Italy 40 Historical Data.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Macroeconomia\rivaluta.it-inflazione.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Ospedali\C_17_bancheDati_13_0_0_file.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Ospedali\C_17_bancheDati_13_allegati_iitemAllegati_2_fileAllegati_itemFile_1_file.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Ospedali\DCIS_ASSB_SSDISTR_13052020121528646.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Ospedali\DCIS_OSPED_COM_13052020121212413.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Ospedali\DCIS_OSPED_COM_13052020121256624.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Ospedali\regpie-ElencoMedciE_1078-all.csv" />
+    <None Include="Projects\Covid\queries\Case\Project\DataSource\Ristori\ristoranti.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\aereoporti.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\andamento_nazionale.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\andamento_province.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\andamento_regioni.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\autostrade.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\comuni_giornaliero_decessi.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\contratti_forniture.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\dati_demografici_provincia.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\dati_demografici_regione.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\elenco_comuni_italiani.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\ferrovie.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\FTSE_Italia_All_Share.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\FTSE_Italia_Mid_Cap.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\FTSE_Italia_Small_Cap .csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\FTSE_MIB.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\FTSE_MIB_TR_EUR.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\Italy_40.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\macroeconomia.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\medici_piemontesi.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\nr_banche_scuole_regioni.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\opere_infrastrutture_portuali_2017.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\opere_infrastrutture_portuali_2018.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\ospedali_italiani.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\ospedali_italiani_2.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\ospedali_letti_right.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\ospedali_letti_wrong.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\pagamenti_contratti_forniture.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\porti.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\raccordi _autostradali.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\raccordi_autostradali %282%29.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\ristoranti.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\tangenziali.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\traffico_aereo_2017.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\traffico_aereo_2018.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\trafori.csv" />
+    <None Include="Projects\Covid\queries\DataSource\Csv\tratte_autostradali_in_concessione.csv" />
+    <None Include="Projects\Covid\queries\Excel\GetAllBadIntoHospitalByRegion.xlsx" />
+    <None Include="Projects\Covid\queries\Excel\GetAllDeadByRegion.xlsx" />
+    <None Include="Projects\Covid\queries\Excel\GetAllDeadByRegionWithWithout.xlsx" />
+    <None Include="Projects\Covid\queries\Excel\GetAllSupplier.xlsx" />
+    <None Include="Projects\Covid\queries\Excel\GetAllSupplierArticles.xlsx" />
+    <None Include="Projects\Covid\queries\Excel\GetMaxRevenueSupplier.xlsx" />
+    <None Include="Projects\Covid\queries\Excel\GetNewPositivesIn.xlsx" />
+    <None Include="Projects\Covid\queries\Excel\GetRegionWithMoreNewPositives.xlsx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Convert\" />
+    <Folder Include="Projects\Gestione progetti\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.6.1">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.6.1 %28x86 e x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="ADODB">
+      <Guid>{B691E011-1797-432E-907A-4D8C69339129}</Guid>
+      <VersionMajor>6</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CDO">
+      <Guid>{CD000000-8B95-11D1-82DB-00C04FB1625D}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Office">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>1</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

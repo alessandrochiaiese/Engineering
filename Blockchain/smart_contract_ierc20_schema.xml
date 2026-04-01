@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!--https://docs.openzeppelin.com/contracts/3.x/api/token/erc20#IERC20-->
+<interface>
+  <!--functions-->
+  <function>
+    <!--Sets the values for name and symbol, initializes decimals with a default value of 18. To select a different value for decimals, use _setupDecimals. All three of these values are immutable: they can only be set once during construction.-->
+    <constructor name_="" symbol_=""/>
+    <!--Returns the name of the token.-->
+    <name abbreviation="" complete=""/>
+    <!--Returns the symbol of the token, usually a shorter version of the name.-->
+    <symbol acronym="" version=""/>
+    <!--the number of decimals used to get its user representation. For example, if decimals equals 2, a balance of 505 tokens should be displayed to a user as 5,05 (505 / 10 ** 2). Tokens usually opt for a value of 18, imitating the relationship between Ether and Wei. This is the value ERC20 uses, unless _setupDecimals is called.-->
+    <decimals value=""/>
+    <!--Start FROM INTERFACE?-->
+    <!--Returns the amount of tokens in existence.-->
+    <totalSupply amount=""/>
+    <!--Returns the amount of tokens owned by account.-->
+    <balanceof account=""/>
+    <!--Moves amount tokens from the caller’s account to recipient. Returns a boolean value indicating whether the operation succeeded. Emits a Transfer event.-->
+    <transfer recipient="" amount=""/>
+    <!--Returns the remaining number of tokens that spender will be allowed to spend on behalf of owner through transferFrom. This is zero by default. This value changes when approve or transferFrom are called.-->
+    <allowance owner="" spender=""/>
+    <!--Sets amount as the allowance of spender over the caller’s tokens. Returns a boolean value indicating whether the operation succeeded.-->
+    <approve spender="" amount=""/>
+    <!--Moves amount tokens from sender to recipient using the allowance mechanism. amount is then deducted from the caller’s allowance. Returns a boolean value indicating whether the operation succeeded. Emits a Transfer event.-->
+    <!--Emits an Approval event indicating the updated allowance. This is not required by the EIP. See the note at the beginning of ERC20.
+        Requirements:
+        sender and recipient cannot be the zero address. sender must have a balance of at least amount. the caller must have allowance for sender's tokens of at least amount.-->
+    <transferfrom sender="" recipient="" amount=""/>
+    <!--End FROM INTERFACE?-->
+
+    <!--Atomically increases the allowance granted to spender by the caller. This is an alternative to approve that can be used as a mitigation for problems described in IERC20.approve. Emits an Approval event indicating the updated allowance.
+        Requirements:
+        spender cannot be the zero address.-->
+    <increaseAllowance spender="" addedValue=""/>
+    <!--Atomically decreases the allowance granted to spender by the caller.
+        This is an alternative to approve that can be used as a mitigation for problems described in IERC20.approve.
+        Emits an Approval event indicating the updated allowance.
+        Requirements:
+        spender cannot be the zero address.
+        spender must have allowance for the caller of at least subtractedValue.-->
+    <decreaseAllowance spender="" subtractedValue=""/>
+    <!--Moves tokens amount from sender to recipient.
+        This is internal function is equivalent to transfer, and can be used to e.g. implement automatic token fees, slashing mechanisms, etc.
+        Emits a transfer event.
+        Requirements:
+        sender cannot be the zero address.
+        recipient cannot be the zero address.
+        sender must have a balance of at least amount.-->
+    <_transfer sender="" recipient="" amount=""/>
+    <!--Creates amount tokens and assigns them to account, increasing the total supply.
+        Emits a transfer event with from set to the zero address.
+        Requirements:
+        to cannot be the zero address.-->
+    <_mint account="" amount=""/>
+    <!--Destroys amount tokens from account, reducing the total supply.
+        Emits a transfer event with to set to the zero address.
+        Requirements:
+        account cannot be the zero address.
+        account must have at least amount tokens.-->
+    <_burn account="" amount=""/>
+    <!--Sets amount as the allowance of spender over the owner s tokens.
+        This internal function is equivalent to approve, and can be used to e.g. set automatic allowances for certain subsystems, etc.
+        Emits an Approval event.
+        Requirements:
+        owner cannot be the zero address.
+        spender cannot be the zero address.-->
+    <_approve owner="" spender="" amount=""/>
+    <!--Sets decimals to a value other than the default one of 18.-->
+    <_setupDecimals decimals_=""/>
+    <!--Hook that is called before any transfer of tokens. This includes minting and burning.
+        Calling conditions:
+        when from and to are both non-zero, amount of from's tokens will be to transferred to to.
+        when from is zero, amount tokens will be minted for to.
+        when to is zero, amount of from's tokens will be burned.
+        from and to are never both zero.
+        To learn more about hooks, head to Using Hooks.-->
+    <_beforeTokenTransfer from="" to="" amount=""/>
+  </function>
+  <!--events-->
+  <event>
+    <!--Emitted when value tokens are moved from one account (from) to another (to). Note that value may be zero.-->
+    <transfer from="" to="" value=""/>
+    <!--Emitted when the allowance of a spender for an owner is set by a call to approve. value is the new allowance.-->
+    <approval owner="" spender="" value=""/>
+  </event>
+</interface>

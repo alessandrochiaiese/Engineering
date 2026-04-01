@@ -1,0 +1,631 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<verbs>
+  <verb type="regular">
+
+    <coniug type="are">
+
+      <mood name="indicative">
+        <temp name="present">
+          <vc numb="1" pers="sing">o</vc>
+          <vc numb="2" pers="sing">i</vc>
+          <vc numb="3" pers="sing">a</vc>
+          <vc numb="1" pers="pl">amo</vc>
+          <vc numb="2" pers="pl">ate</vc>
+          <vc numb="3" pers="pl">ano</vc>
+        </temp>
+        <temp name="simple past">
+
+        </temp>
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">avo</vc>
+          <vc numb="2" pers="sing">avi</vc>
+          <vc numb="3" pers="sing">ava</vc>
+          <vc numb="1" pers="pl">avamo</vc>
+          <vc numb="2" pers="pl">avate</vc>
+          <vc numb="3" pers="pl">avano</vc>
+        </temp>
+        <temp name="past imperfect">
+
+        </temp>
+
+        <temp name="remote">
+          <vc numb="1" pers="sing">ai</vc>
+          <vc numb="2" pers="sing">aste</vc>
+          <vc numb="3" pers="sing">ò</vc>
+          <vc numb="1" pers="pl">ammo</vc>
+          <vc numb="2" pers="pl">aste</vc>
+          <vc numb="3" pers="pl">arono</vc>
+        </temp>
+        <temp name="past remote">
+
+        </temp>
+
+        <temp name="future">
+          <vc numb="1" pers="sing">erò</vc>
+          <vc numb="2" pers="sing">erai</vc>
+          <vc numb="3" pers="sing">erà</vc>
+          <vc numb="1" pers="pl">eremo</vc>
+          <vc numb="2" pers="pl">erete</vc>
+          <vc numb="3" pers="pl">eranno</vc>
+        </temp>
+        <temp name="past future">
+
+        </temp>
+
+      </mood>
+      <mood name="subjunctive">
+        <temp name="present">
+          <vc numb="1" pers="sing">i</vc>
+          <vc numb="2" pers="sing">i</vc>
+          <vc numb="3" pers="sing">i</vc>
+          <vc numb="1" pers="pl">assimo</vc>
+          <vc numb="2" pers="pl">aste</vc>
+          <vc numb="3" pers="pl">assero</vc>
+        </temp>
+        <temp name="simple past">
+
+        </temp>
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">aavo</vc>
+          <vc numb="2" pers="sing">avi</vc>
+          <vc numb="3" pers="sing">ava</vc>
+          <vc numb="1" pers="pl">avamo</vc>
+          <vc numb="2" pers="pl">avate</vc>
+          <vc numb="3" pers="pl">avano</vc>
+        </temp>
+        <temp name="past imperfect">
+
+        </temp>
+
+      </mood>
+      <mood name="conditional">
+        <temp name="present">
+
+        </temp>
+        <temp name="past">
+
+        </temp>
+      </mood>
+      <mood name="gerund">
+        <temp name="present">
+
+        </temp>
+        <temp name="past">
+
+        </temp>
+      </mood>
+      <mood name="participle">
+        <temp name="present">
+
+        </temp>
+        <temp name="past">
+
+        </temp>
+      </mood>
+      <mood name="infinite">
+        <temp name="present">
+
+        </temp>
+        <temp name="past">
+
+        </temp>
+      </mood>
+    </coniug>
+
+    <coniug type="ere">
+
+    </coniug>
+
+    <coniug type="ire">
+
+    </coniug>
+
+  </verb>
+
+  <verb type="ausiliar">
+
+    <coniug type="essere">
+
+      <mood name="indicative">
+        <temp name="present">
+          <vc numb="1" pers="sing">sono</vc>
+          <vc numb="2" pers="sing">sei</vc>
+          <vc numb="3" pers="sing">è</vc>
+          <vc numb="1" pers="pl">siamo</vc>
+          <vc numb="2" pers="pl">siete</vc>
+          <vc numb="3" pers="pl">sono</vc>
+        </temp>
+        <temp name="simple past" />
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">ero</vc>
+          <vc numb="2" pers="sing">eri</vc>
+          <vc numb="3" pers="sing">era</vc>
+          <vc numb="1" pers="pl">eravamo</vc>
+          <vc numb="2" pers="pl">eravate</vc>
+          <vc numb="3" pers="pl">erano</vc>
+        </temp>
+        <temp name="past imperfect" />
+
+        <temp name="remote">
+          <vc numb="1" pers="sing">fui</vc>
+          <vc numb="2" pers="sing">fosti</vc>
+          <vc numb="3" pers="sing">fu</vc>
+          <vc numb="1" pers="pl">fummo</vc>
+          <vc numb="2" pers="pl">foste</vc>
+          <vc numb="3" pers="pl">furono</vc>
+        </temp>
+        <temp name="past remote" />
+
+        <temp name="future">
+          <vc numb="1" pers="sing">sarò</vc>
+          <vc numb="2" pers="sing">sarai</vc>
+          <vc numb="3" pers="sing">sarà</vc>
+          <vc numb="1" pers="pl">saremo</vc>
+          <vc numb="2" pers="pl">sarete</vc>
+          <vc numb="3" pers="pl">saranno</vc>
+        </temp>
+        <temp name="past future" />
+
+      </mood>
+      <mood name="subjunctive">
+        <temp name="present">
+          <vc numb="1" pers="sing">sia</vc>
+          <vc numb="2" pers="sing">sia</vc>
+          <vc numb="3" pers="sing">sia</vc>
+          <vc numb="1" pers="pl">siamo</vc>
+          <vc numb="2" pers="pl">siate</vc>
+          <vc numb="3" pers="pl">siano</vc>
+        </temp>
+        <temp name="simple past"/>
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">fossi</vc>
+          <vc numb="2" pers="sing">fosti</vc>
+          <vc numb="3" pers="sing">fosse</vc>
+          <vc numb="1" pers="pl">fossimo</vc>
+          <vc numb="2" pers="pl">foste</vc>
+          <vc numb="3" pers="pl">furono</vc>
+        </temp>
+        <temp name="past imperfect" />
+
+      </mood>
+      <mood name="conditional">
+        <temp name="present">
+          <vc numb="1" pers="sing">sarei</vc>
+          <vc numb="2" pers="sing">saresti</vc>
+          <vc numb="3" pers="sing">sarebbe</vc>
+          <vc numb="1" pers="pl">saremmo</vc>
+          <vc numb="2" pers="pl">sareste</vc>
+          <vc numb="3" pers="pl">sarebbero</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+      <mood name="gerund">
+        <temp name="present">
+          <vc>essendo</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+      <mood name="participle">
+        <temp name="present">
+          <vc>essente</vc>
+        </temp>
+        <temp name="past">
+          <vc>stato</vc>
+        </temp>
+      </mood>
+      <mood name="infinite">
+        <temp name="present">
+          <vc>essere</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+    </coniug>
+
+    <coniug type="avere">
+
+      <mood name="indicative">
+        <temp name="present">
+          <vc numb="1" pers="sing">ho</vc>
+          <vc numb="2" pers="sing">hai</vc>
+          <vc numb="3" pers="sing">ha</vc>
+          <vc numb="1" pers="pl">abbiamo</vc>
+          <vc numb="2" pers="pl">avete</vc>
+          <vc numb="3" pers="pl">hanno</vc>
+        </temp>
+        <temp name="simple past" />
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">avevo</vc>
+          <vc numb="2" pers="sing">avevi</vc>
+          <vc numb="3" pers="sing">aveva</vc>
+          <vc numb="1" pers="pl">avevamo</vc>
+          <vc numb="2" pers="pl">avevate</vc>
+          <vc numb="3" pers="pl">avevano</vc>
+        </temp>
+        <temp name="past imperfect" />
+
+        <temp name="remote">
+          <vc numb="1" pers="sing">ebbi</vc>
+          <vc numb="2" pers="sing">avesti</vc>
+          <vc numb="3" pers="sing">ebbe</vc>
+          <vc numb="1" pers="pl">avemmo</vc>
+          <vc numb="2" pers="pl">aveste</vc>
+          <vc numb="3" pers="pl">ebbero</vc>
+        </temp>
+        <temp name="past remote" />
+
+        <temp name="future">
+          <vc numb="1" pers="sing">avrò</vc>
+          <vc numb="2" pers="sing">avrai</vc>
+          <vc numb="3" pers="sing">avrà</vc>
+          <vc numb="1" pers="pl">avremo</vc>
+          <vc numb="2" pers="pl">avrete</vc>
+          <vc numb="3" pers="pl">avranno</vc>
+        </temp>
+        <temp name="past future" />
+
+      </mood>
+      <mood name="subjunctive">
+        <temp name="present">
+          <vc numb="1" pers="sing">abbia</vc>
+          <vc numb="2" pers="sing">abbia</vc>
+          <vc numb="3" pers="sing">abbia</vc>
+          <vc numb="1" pers="pl">abbiamo</vc>
+          <vc numb="2" pers="pl">abbiate</vc>
+          <vc numb="3" pers="pl">abbiano</vc>
+        </temp>
+        <temp name="simple past"/>
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">fossi</vc>
+          <vc numb="2" pers="sing">fosti</vc>
+          <vc numb="3" pers="sing">fosse</vc>
+          <vc numb="1" pers="pl">fossimo</vc>
+          <vc numb="2" pers="pl">foste</vc>
+          <vc numb="3" pers="pl">furono</vc>
+        </temp>
+        <temp name="past imperfect" />
+
+      </mood>
+      <mood name="conditional">
+        <temp name="present">
+          <vc numb="1" pers="sing">avrei</vc>
+          <vc numb="2" pers="sing">avresti</vc>
+          <vc numb="3" pers="sing">avrebbe</vc>
+          <vc numb="1" pers="pl">avremmo</vc>
+          <vc numb="2" pers="pl">avreste</vc>
+          <vc numb="3" pers="pl">avrebbero</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+      <mood name="gerund">
+        <temp name="present">
+          <vc>avendo</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+      <mood name="participle">
+        <temp name="present">
+          <vc>avente</vc>
+        </temp>
+        <temp name="past">
+          <vc>avuto</vc>
+        </temp>
+      </mood>
+      <mood name="infinite">
+        <temp name="present">
+          <vc>avere</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+    </coniug>
+
+  </verb>
+
+  <verb type="servile">
+
+    <coniug type="dovere">
+
+      <mood name="indicative">
+        <temp name="present">
+          <vc numb="1" pers="sing">devo</vc>
+          <vc numb="2" pers="sing">devi</vc>
+          <vc numb="3" pers="sing">deve</vc>
+          <vc numb="1" pers="pl">dobbiamo</vc>
+          <vc numb="2" pers="pl">dovete</vc>
+          <vc numb="3" pers="pl">devono</vc>
+        </temp>
+        <temp name="simple past" />
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">dovevo</vc>
+          <vc numb="2" pers="sing">dovevi</vc>
+          <vc numb="3" pers="sing">doveva</vc>
+          <vc numb="1" pers="pl">dovevamo</vc>
+          <vc numb="2" pers="pl">dovevate</vc>
+          <vc numb="3" pers="pl">dovevano</vc>
+        </temp>
+        <temp name="past imperfect" />
+
+        <temp name="remote">
+          <vc numb="1" pers="sing">dovei</vc>
+          <vc numb="2" pers="sing">dovesti</vc>
+          <vc numb="3" pers="sing">dovè</vc>
+          <vc numb="1" pers="pl">dovemmo</vc>
+          <vc numb="2" pers="pl">doveste</vc>
+          <vc numb="3" pers="pl">doverono</vc>
+        </temp>
+        <temp name="past remote" />
+
+        <temp name="future">
+          <vc numb="1" pers="sing">dovrò</vc>
+          <vc numb="2" pers="sing">dovrai</vc>
+          <vc numb="3" pers="sing">dovrà</vc>
+          <vc numb="1" pers="pl">dovremo</vc>
+          <vc numb="2" pers="pl">dovrete</vc>
+          <vc numb="3" pers="pl">dovranno</vc>
+        </temp>
+        <temp name="past future" />
+
+      </mood>
+      <mood name="subjunctive">
+        <temp name="present">
+          <vc numb="1" pers="sing">debba</vc>
+          <vc numb="2" pers="sing">debba</vc>
+          <vc numb="3" pers="sing">debba</vc>
+          <vc numb="1" pers="pl">dobbiamo</vc>
+          <vc numb="2" pers="pl">dobbiate</vc>
+          <vc numb="3" pers="pl">debbano</vc>
+        </temp>
+        <temp name="simple past"/>
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">dovessi</vc>
+          <vc numb="2" pers="sing">dovessi</vc>
+          <vc numb="3" pers="sing">dovessi</vc>
+          <vc numb="1" pers="pl">dovessimo</vc>
+          <vc numb="2" pers="pl">doveste</vc>
+          <vc numb="3" pers="pl">dovessero</vc>
+        </temp>
+        <temp name="past imperfect" />
+
+      </mood>
+      <mood name="conditional">
+        <temp name="present">
+          <vc numb="1" pers="sing">dovrei</vc>
+          <vc numb="2" pers="sing">dovresti</vc>
+          <vc numb="3" pers="sing">dovrebbe</vc>
+          <vc numb="1" pers="pl">dovremmo</vc>
+          <vc numb="2" pers="pl">dovreste</vc>
+          <vc numb="3" pers="pl">dovrebbero</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+      <mood name="gerund">
+        <temp name="present">
+          <vc>dovendo</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+      <mood name="participle">
+        <temp name="present">
+          <vc>dovente</vc>
+        </temp>
+        <temp name="past">
+          <vc>dovuto</vc>
+        </temp>
+      </mood>
+      <mood name="infinite">
+        <temp name="present">
+          <vc>dovere</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+    </coniug>
+
+    <coniug type="potere">
+
+      <mood name="indicative">
+        <temp name="present">
+          <vc numb="1" pers="sing">posso</vc>
+          <vc numb="2" pers="sing">puoi</vc>
+          <vc numb="3" pers="sing">può</vc>
+          <vc numb="1" pers="pl">possiamo</vc>
+          <vc numb="2" pers="pl">potete</vc>
+          <vc numb="3" pers="pl">possono</vc>
+        </temp>
+        <temp name="simple past" />
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">potevo</vc>
+          <vc numb="2" pers="sing">potevi</vc>
+          <vc numb="3" pers="sing">poteva</vc>
+          <vc numb="1" pers="pl">potevamo</vc>
+          <vc numb="2" pers="pl">potevate</vc>
+          <vc numb="3" pers="pl">potevano</vc>
+        </temp>
+        <temp name="past imperfect" />
+
+        <temp name="remote">
+          <vc numb="1" pers="sing">potei</vc>
+          <vc numb="2" pers="sing">potesti</vc>
+          <vc numb="3" pers="sing">potè</vc>
+          <vc numb="1" pers="pl">potemmo</vc>
+          <vc numb="2" pers="pl">poteste</vc>
+          <vc numb="3" pers="pl">potebbero</vc>
+        </temp>
+        <temp name="past remote" />
+
+        <temp name="future">
+          <vc numb="1" pers="sing">potrò</vc>
+          <vc numb="2" pers="sing">potrai</vc>
+          <vc numb="3" pers="sing">potrà</vc>
+          <vc numb="1" pers="pl">potremo</vc>
+          <vc numb="2" pers="pl">potrete</vc>
+          <vc numb="3" pers="pl">potranno</vc>
+        </temp>
+        <temp name="past future" />
+
+      </mood>
+      <mood name="subjunctive">
+        <temp name="present">
+          <vc numb="1" pers="sing">possa</vc>
+          <vc numb="2" pers="sing">possa</vc>
+          <vc numb="3" pers="sing">possa</vc>
+          <vc numb="1" pers="pl">possiamo</vc>
+          <vc numb="2" pers="pl">possiate</vc>
+          <vc numb="3" pers="pl">possino</vc>
+        </temp>
+        <temp name="simple past"/>
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">potessi</vc>
+          <vc numb="2" pers="sing">potesti</vc>
+          <vc numb="3" pers="sing">potesse</vc>
+          <vc numb="1" pers="pl">potessimo</vc>
+          <vc numb="2" pers="pl">poteste</vc>
+          <vc numb="3" pers="pl">potessero</vc>
+        </temp>
+        <temp name="past imperfect" />
+
+      </mood>
+      <mood name="conditional">
+        <temp name="present">
+          <vc numb="1" pers="sing">potrei</vc>
+          <vc numb="2" pers="sing">poresti</vc>
+          <vc numb="3" pers="sing">potrebbe</vc>
+          <vc numb="1" pers="pl">potremmo</vc>
+          <vc numb="2" pers="pl">potreste</vc>
+          <vc numb="3" pers="pl">potrebbero</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+      <mood name="gerund">
+        <temp name="present">
+          <vc>potendo</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+      <mood name="participle">
+        <temp name="present">
+          <vc>potente</vc>
+        </temp>
+        <temp name="past">
+          <vc>potuto</vc>
+        </temp>
+      </mood>
+      <mood name="infinite">
+        <temp name="present">
+          <vc>potere</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+    </coniug>
+
+    <coniug type="volere">
+
+      <mood name="indicative">
+        <temp name="present">
+          <vc numb="1" pers="sing">voglio</vc>
+          <vc numb="2" pers="sing">vuoi</vc>
+          <vc numb="3" pers="sing">vuole</vc>
+          <vc numb="1" pers="pl">vogliamo</vc>
+          <vc numb="2" pers="pl">volete</vc>
+          <vc numb="3" pers="pl">vogliono</vc>
+        </temp>
+        <temp name="simple past" />
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">volevo</vc>
+          <vc numb="2" pers="sing">volevi</vc>
+          <vc numb="3" pers="sing">voleva</vc>
+          <vc numb="1" pers="pl">volevamo</vc>
+          <vc numb="2" pers="pl">volevate</vc>
+          <vc numb="3" pers="pl">volevano</vc>
+        </temp>
+        <temp name="past imperfect" />
+
+        <temp name="remote">
+          <vc numb="1" pers="sing">volli</vc>
+          <vc numb="2" pers="sing">volesti</vc>
+          <vc numb="3" pers="sing">volle</vc>
+          <vc numb="1" pers="pl">volemmo</vc>
+          <vc numb="2" pers="pl">vorreste</vc>
+          <vc numb="3" pers="pl">vollero</vc>
+        </temp>
+        <temp name="past remote" />
+
+        <temp name="future">
+          <vc numb="1" pers="sing">vorrò</vc>
+          <vc numb="2" pers="sing">vorrai</vc>
+          <vc numb="3" pers="sing">vorrà</vc>
+          <vc numb="1" pers="pl">vorremo</vc>
+          <vc numb="2" pers="pl">vorrete</vc>
+          <vc numb="3" pers="pl">vorranno</vc>
+        </temp>
+        <temp name="past future" />
+
+      </mood>
+      <mood name="subjunctive">
+        <temp name="present">
+          <vc numb="1" pers="sing">voglia</vc>
+          <vc numb="2" pers="sing">voglia</vc>
+          <vc numb="3" pers="sing">voglia</vc>
+          <vc numb="1" pers="pl">vogliamo</vc>
+          <vc numb="2" pers="pl">vogliate</vc>
+          <vc numb="3" pers="pl">vogliano</vc>
+        </temp>
+        <temp name="simple past"/>
+
+        <temp name="imperfect">
+          <vc numb="1" pers="sing">vollessi</vc>
+          <vc numb="2" pers="sing">vollessi</vc>
+          <vc numb="3" pers="sing">vollesse</vc>
+          <vc numb="1" pers="pl">volessimo</vc>
+          <vc numb="2" pers="pl">voleste</vc>
+          <vc numb="3" pers="pl">volessero</vc>
+        </temp>
+        <temp name="past imperfect" />
+
+      </mood>
+      <mood name="conditional">
+        <temp name="present">
+          <vc numb="1" pers="sing">vorrei</vc>
+          <vc numb="2" pers="sing">vorresti</vc>
+          <vc numb="3" pers="sing">vorrebbe</vc>
+          <vc numb="1" pers="pl">vorremmo</vc>
+          <vc numb="2" pers="pl">vorreste</vc>
+          <vc numb="3" pers="pl">vorrebbero</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+      <mood name="gerund">
+        <temp name="present">
+          <vc>volendo</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+      <mood name="participle">
+        <temp name="present">
+          <vc>volente</vc>
+        </temp>
+        <temp name="past">
+          <vc>voluto</vc>
+        </temp>
+      </mood>
+      <mood name="infinite">
+        <temp name="present">
+          <vc>volere</vc>
+        </temp>
+        <temp name="past" />
+      </mood>
+    </coniug>
+
+    <coniug type="sapere"></coniug>
+    <coniug type="preferire"></coniug>
+  </verb>
+</verbs>

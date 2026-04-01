@@ -1,0 +1,26 @@
+﻿using System;
+
+namespace IntelligencBook.NeuralNetwork.Methods.SupervisedLearning.DeepLearning.ConvolutionNeuralNetwork
+{
+    interface iLayer
+    {
+        double[,] Weights { get; set; }
+        double[] Values { get; set; }
+        double[] ZVals { get; set; }
+        double[] Errors { get; set; }
+        double AvgUpdate { get; set; }
+        int Length { get; set; }
+        int InputLength { get; set; }
+
+        iLayer Init(Random r, bool isoutput);
+        void Descend(int batchsize);
+        /// <summary>
+        /// Descent for other layers
+        /// </summary>
+        /// <param name="input">Previous layer's values</param>
+        /// <param name="output">Whether the layer is the output layer</param>
+        void Backprop(double[] input, iLayer outputlayer, bool isoutput, int correct);
+        void Calculate(double[] input, bool output);
+        void Calculate(double[,] input, bool output);
+    }
+}

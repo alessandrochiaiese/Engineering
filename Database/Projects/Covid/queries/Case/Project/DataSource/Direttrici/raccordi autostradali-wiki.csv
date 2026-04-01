@@ -1,0 +1,32 @@
+Number,Nome,Lunghezza,Tratta
+A1,Raccordo Milano-Piazzale Corvetto,2,A1-Milano Piazzale Corvetto
+A1,Diramazione Capodichino,3,A1-Aereoporto di Capodichino-A56
+A1dir,Diramazione Roma nord,23,A1-GRA
+A1dir,Diramazione Roma sud,20,A1-GRA
+A2,A2 dir. Napoli,2,A2-A3
+A2,A2 dir. Reggio Calabria,9,Reggio Calabria
+A4,Raccordo Chivasso,6,A4-Verolengo
+A4/5,Raccordo Ivrea-Santhià,23.6,A5
+,Raccordo Aosta-Gran San Bernardo,7.9,A5-SS27
+A6,Diramazione per Fossano,6.6,A6-Fossano
+A8-A26,Diramazione Gallarate-Gattico,23.2,A8-A26
+A11,Diramazione Lucca-Viareggio,20,A11-A12
+A12,Diramazione per Livorno,4.5,A12-Livorno
+A13,Diramazione per Padova sud,4.3,A13-Padova
+A13,Diramazione per Ferrara,6.3,Ferrara-RA8
+A14,Raccordo per Tangenziale di Bari,4.6,A14_tangenziale di Bari
+A14dir,Diramazione per Ravenna,29.8,Ravenna
+A15,Diramazione La Spezia-Santo Stefano di Magra,,A15-La Spezia
+A18dir.,Diramazione per Catania,3.7,A18-Catania
+A19dir.,Raccordo A19-Palermo,5.2,A19-Circonvallazione di Palermo
+A21dir.,Diramazione per Fiorenzuola,12.3,A1-A21
+A26dir.,Diramazione Stroppiana-Santhià,29.7,A4-A26
+A26dir.,Diramazione Predosa-bettole,17,A7-A26
+A29dir.,Diramazione Alcamo-Trapani,36.9,A29-Trapani
+A29dir A,Diramazione per Birgi,13.1,A29dir-Aereoporto di Trapani-Birgi
+A29 rac c,Bretella aereoporto Falcone e Borsellino,4,A29-Aereoporto di Palermo
+A29rac bis,Raccordo per via Belgio,5.6,A29-Circonvallazione di Palermo
+A55,Diramazione per Pinerolo,23.44,A55-Pinerolo
+A55,Diramazione per Moncalieri,6.18,A6-Mocalieri
+A55,Raccordo della Falchera,3.13,A55-A4-SR11
+A57 ,Bretetlla/raccordo aereoporto,6.73,A57-Aereoporto di Venezia

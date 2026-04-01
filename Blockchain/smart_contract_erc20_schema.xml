@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!--https://docs.openzeppelin.com/contracts/3.x/api/token/erc20#IERC20-->
+<interface>
+  <!--functions-->
+  <function>
+    <!--Returns the amount of tokens in existence.-->
+    <totalSupply amount=""/>
+    <!--Returns the amount of tokens owned by account.-->
+    <balanceof account=""/>
+    <!--Moves amount tokens from the caller’s account to recipient. Returns a boolean value indicating whether the operation succeeded. Emits a Transfer event.-->
+    <transfer recipient="" amount=""/>
+    <!--Returns the remaining number of tokens that spender will be allowed to spend on behalf of owner through transferFrom. This is zero by default. This value changes when approve or transferFrom are called.-->
+    <allowance owner="" spender=""/>
+    <!--Sets amount as the allowance of spender over the caller’s tokens. Returns a boolean value indicating whether the operation succeeded.-->
+    <approve spender="" amount=""/>
+    <!--Moves amount tokens from sender to recipient using the allowance mechanism. amount is then deducted from the caller’s allowance. Returns a boolean value indicating whether the operation succeeded. Emits a Transfer event.-->
+    <transferfrom sender="" recipient="" amount=""/>
+  </function>
+  <!--events-->
+  <event>
+    <!--Emitted when value tokens are moved from one account (from) to another (to). Note that value may be zero.-->
+    <transfer from="" to="" value=""/>
+    <!--Emitted when the allowance of a spender for an owner is set by a call to approve. value is the new allowance.-->
+    <approval owner="" spender="" value=""/>
+  </event>
+</interface>

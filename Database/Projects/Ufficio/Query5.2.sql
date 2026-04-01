@@ -1,0 +1,8 @@
+﻿SELECT IMP1.Nome
+FROM Impiegati IMP1 JOIN Sedi SED1 ON (IMP1.Sede=SED1.Sede) 
+WHERE SED1.Città NOT IN
+(
+SELECT Città
+FROM Prog 
+WHERE CodProg=’P02’
+);

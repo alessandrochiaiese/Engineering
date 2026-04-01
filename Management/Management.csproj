@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7C808191-A8DF-4D8F-920D-4B4966D40A4B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Management</RootNamespace>
+    <AssemblyName>Management</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="HtmlAgilityPack, Version=1.11.28.0, Culture=neutral, PublicKeyToken=bd319b19eaf3b43a, processorArchitecture=MSIL">
+      <HintPath>..\packages\HtmlAgilityPack.1.11.28\lib\Net45\HtmlAgilityPack.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssetsProductionSystem\WCM\Losses.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\PillarsTechnique\AutomousMaintenance.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\PillarsTechnique\QualityControlMaintenance.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\PillarsTechnique\QualityControlProblemSolving.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\PillarsTechnique\LogisticCustomerSatisfaction.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\PillarsTechnique\ProfessionalMaintenance.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\PillarsTechnique\PeopleDevelopment.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\PillarsTechnique\WorkplaceOrganization.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\PillarsTechnique\FocusImprovement.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\PillarsTechnique\CostDeployment.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\PillarsTechnique\Safety.cs" />
+    <Compile Include="AssetsProductionSystem\WCM\WorldClassManufacturing.cs" />
+    <Compile Include="Planning\BusinessPlan.cs" />
+    <Compile Include="BusinessProcesses.cs" />
+    <Compile Include="Planning\BusinessModelCanvas.cs" />
+    <Compile Include="ContabilityAmistationSystem\EconomicBalance.cs" />
+    <Compile Include="ContabilityAmistationSystem\FinancialStatement.cs" />
+    <Compile Include="ContabilityAmistationSystem\IncomeStatement.cs" />
+    <Compile Include="ContabilityAmistationSystem\IntegrativeNotation.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Acquisti.cs" />
+    <Compile Include="EnterpriseResourcePlanning\SitiWeb\Chat.cs" />
+    <Compile Include="EnterpriseResourcePlanning\SitiWeb\FileSharing.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Comunicazione\Mailinglist.cs" />
+    <Compile Include="EnterpriseResourcePlanning\SitiWeb\VideoChat.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Documenti\SpreadSheet.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Sondaggi.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Vendite\AssistenzaClienti.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Calendario.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Comunicazione\Comunicaizoni.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Contabilità.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Contatti.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Vendite\CRM.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\DataCleaning.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\RisorseUmane\Dipendenti.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Documenti\Documenti.cs" />
+    <Compile Include="EnterpriseResourcePlanning\SitiWeb\Ecommerce.cs" />
+    <Compile Include="EnterpriseResourcePlanning\SitiWeb\ELearning.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Eventi.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Ferie.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\FieldService.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Vendite\Firma.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\FogliOre.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Produzione\GestioneCicloVitaProdotto.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\GestioneCompetenze.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Impostazioni.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Iscrizioni.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Magazzino.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Produzione\Manutenzione.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Marketing\MarketingViaEMail.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Vendite\Noleggio.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Comunicazione\Note.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\RisorseUmane\NoteSpese.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Pianificazione.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Produzione\Produzione.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Progetti.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Vendite\PuntoVendita\PuntoVendita.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\Produzione\Qualita.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Processi\RisorseUmane\SelezionePersonale.cs" />
+    <Compile Include="EnterpriseResourcePlanning\SitiWeb\SitoWeb.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Marketing\SocialMarketing.cs" />
+    <Compile Include="EnterpriseResourcePlanning\StrumentiProduttivita\Studio.cs" />
+    <Compile Include="EnterpriseResourcePlanning\Vendite\Vendite.cs" />
+    <Compile Include="InformationBrokering\LawSurvey.cs" />
+    <Compile Include="InformationBrokering\MarketSurvey.cs" />
+    <Compile Include="InformationBrokering\PatentsSurvey.cs" />
+    <Compile Include="Planning\ProjectManagement.cs" />
+    <Compile Include="AssetsProductionSystem\QualityFunctionalDevelopment.cs" />
+    <Compile Include="AssetsProductionSystem\SixSigma.cs" />
+    <Compile Include="AssetsProductionSystem\TotalQualityManagement.cs" />
+    <Compile Include="Util\WorkBreakdownStructure.cs" />
+    <Compile Include="Util\LossBreakdownStructure.cs" />
+    <Compile Include="Util\CostBreakdownStructure.cs" />
+    <Compile Include="VisualManagement\5T.cs" />
+    <Compile Include="OrganizationDesign\ContigenciesFactor.cs" />
+    <Compile Include="OrganizationDesign\Organization.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Resource.cs" />
+    <Compile Include="Util\BreakdownStructure.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Agil-deliverable tree\" />
+    <Folder Include="AssetsProductionSystem\Industria 4.0\CyberSecurity\" />
+    <Folder Include="AssetsProductionSystem\Industria 4.0\IOT nd Big Data\" />
+    <Folder Include="InformativeSystem\" />
+    <Folder Include="InnovationValutationSystem\" />
+    <Folder Include="KnowledgeManagement\" />
+    <Folder Include="Management\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Mathematic\Mathematic.csproj">
+      <Project>{049c0381-4c0e-42e9-afe4-563798c973d3}</Project>
+      <Name>Mathematic</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="EnterpriseResourcePlanning\Processi\termini_pagamento.sql" />
+    <Content Include="EnterpriseResourcePlanning\Processi\tipo_etichetta.sql" />
+    <Content Include="EnterpriseResourcePlanning\Processi\tipo_indirizzo.sql" />
+    <Content Include="EnterpriseResourcePlanning\Processi\tipo_identita.sql" />
+    <Content Include="EnterpriseResourcePlanning\Processi\identita.sql" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

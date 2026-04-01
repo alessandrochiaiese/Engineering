@@ -1,0 +1,8 @@
+﻿SELECT S.Sedi
+FROM SEDI S
+WHERE EXISTS 
+(
+SELECT *
+FROM IMP H
+WHERE H.Ruolo = ‘Programmatore’
+);
